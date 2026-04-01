@@ -628,6 +628,14 @@ body.dark{
 /* =========================
         Main A propos
         ========================= */
+.photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 10%;
+  border: var(--troiqizeme-color) 3px solid;
+  box-shadow: 0 0 0 6px rgba(159,255,107,0.15), 0 8px 32px rgba(0,0,0,0.3);
+  object-fit: cover;
+}
 .information {
   display: flex;
   flex-direction: column;
@@ -638,11 +646,13 @@ body.dark{
   margin-bottom: 30px;
 }
 .information p {
-  font-size: 1.1em;
-  width: 320px;
+  font-size: 0.9em;
+  width: 93%;
   color: var(--primary-color);
   text-align: justify;
-  border: var(--troiqizeme-color) 1px solid;
+  border: var(--troiqizeme-color) 2px solid;
+  border-radius: 2px;
+  padding: 5px;
 }
 /* =========================
         Main Contact
@@ -824,9 +834,8 @@ footer {
     font-family: 'Poppins', sans-serif;
     background-color: var(--primary-color);
     width: 100%;
-    min-height: 100px;
+    min-height: 260px;
     color: var(--secondary-color);
-    margin-bottom: 0%;
     gap: 60px;
 }
 .logos {
