@@ -221,17 +221,17 @@ header button.Mtablette{
 
 /* Séparateur avant le bouton LinkedIn */
 .navigation .group {
-  margin-top: 20px !important;
+  margin-top: 20px;
   border-top: 1px solid rgba(255,255,255,0.12);
   padding-top: 16px;
 }
 
 /* Refonte du bouton LinkedIn dans la nav */
 .nav .group {
-  background: rgba(255,255,255,0.08) !important;
-  border: 1px solid rgba(255,255,255,0.2) !important;
-  border-radius: 10px !important;
-  padding: 10px 14px !important;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  padding: 10px 14px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -244,15 +244,15 @@ header button.Mtablette{
 }
 
 .nav .group:hover {
-  background: rgba(255,255,255,0.18) !important;
-  border-color: var(--troiqizeme-color) !important;
+  background: rgba(255,255,255,0.18);
+  border-color: var(--troiqizeme-color);
 }
 
 .nav .group a {
-  background: none !important;
-  padding: 0 !important;
-  border-radius: 0 !important;
-  transform: none !important;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  transform: none;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -261,8 +261,8 @@ header button.Mtablette{
 }
 
 .nav .group a:hover {
-  background: none !important;
-  transform: none !important;
+  background: none;
+  transform: none;
 }
 
 .nav .group a::before {
@@ -761,7 +761,6 @@ body.dark{
         ========================= */
 footer {
     display: flex;
-
     align-items: center;
     font-family: 'Poppins', sans-serif;
     background-color: var(--primary-color);
@@ -803,4 +802,28 @@ table {
     margin: 20px auto;
     background-color: var(--secondary-color);
     border: 2px solid #dee2e6;
+}
+/* =========================
+        Scroll button
+        ========================= */
+.scroll-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--troiqizeme-color);
+    color: var(--secondary-color);
+    cursor: pointer;
+    opacity: 0.9;
+    transition: opacity 0.5s ease;
+}
+.scroll-to-top:hover {
+  color: var(--primary-color);
+}
+.scroll-to-top svg {
+    width: 20px;
+    height: 20px;
+    margin: 9px;
 }
