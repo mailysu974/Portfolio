@@ -478,20 +478,20 @@ body.dark{
   color: var(--secondary-color);
   font-size: 3em;
   font-weight: 900;
-  text-shadow: 0 0 10px var(--primary-color);
+  text-shadow: 0 0 10px var(--troiqizeme-color);
   margin-left: -130px;
 }
 .banner h3 {
   color: var(--secondary-color);
   font-size: 1.5em;
   font-weight: 700;
-  text-shadow: 0 0 5px rgba(0,0,0,0.3);
+  text-shadow: 0 0 5px var(--troiqizeme-color);
 }
 .banner h4 {
   color: var(--secondary-color);
   font-size: 2em;
   font-weight: 700;
-  text-shadow: 0 0 9px var(--primary-color);
+  text-shadow: 0 0 9px var(--troiqizeme-color);
   text-decoration: dashed underline var(--secondary-color);
   text-decoration-thickness: 2.5px;
 }
@@ -537,7 +537,7 @@ body.dark{
   color: var(--primary-color);
   font-size: 1.2em;
   font-weight:400;
-  text-shadow: 0 0 5px rgba(0,0,0,0.3);
+  text-shadow: 0 0 5px var(--troiqizeme-color);
 }
 .competence-item ul {
   margin-left: 30px;
@@ -546,7 +546,7 @@ body.dark{
   color: var(--primary-color);
   font-size: 0.9em;
   font-weight: 300;
-  text-shadow: 0 0 3px rgba(0,0,0,0.2);
+  text-shadow: 0 0 3px var(--troiqizeme-color);
   margin-bottom: 3px;
 }
 .svg {
@@ -682,7 +682,7 @@ body.dark{
   color: var(--primary-color);
   font-size: 2em;
   font-weight: 700;
-  text-shadow: 0 0 10px var(--primary-color);
+  text-shadow: 0 0 10px var(--troiqizeme-color);
   text-decoration: dashed underline var(--primary-color);
   text-decoration-thickness: 2.5px;
   margin-bottom: 10px;
@@ -692,7 +692,7 @@ body.dark{
   color: var(--primary-color);
   font-size: 1.2em;
   font-weight: 500;
-  text-shadow: 0 0 5px rgba(0,0,0,0.3);
+  text-shadow: 0 0 5px var(--troiqizeme-color);
   margin-bottom: 20px;
 }
 .form label {
@@ -762,6 +762,52 @@ input.invalid {
     margin-top: 5px;
     min-height: 18px;
     font-weight: 500;
+}
+/* =========================
+        Main CV
+        ========================= */
+.cv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    gap: 10px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.cv img {
+    width: 350px;
+    border: var(--troiqizeme-color) 3px solid;
+    box-shadow: 0 0 0 6px rgba(159,255,107,0.15), 0 8px 32px rgba(0,0,0,0.3);
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 25px;
+}
+.cv img:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 0 8px rgba(159,255,107,0.25), 0 12px 40px rgba(0,0,0,0.35);
+    margin-bottom: 30px;
+}
+.cv h1 {
+  color: var(--primary-color);
+  font-size: 2em;
+  font-weight: 900;
+  text-decoration: underline var(--primary-color);
+  text-decoration-thickness: 2.5px;
+  text-shadow: var(--troiqizeme-color) 0 0 8px;
+}
+.cv h2 {
+    color: var(--primary-color);
+    font-size: 1em;
+    font-weight:400;
+    text-shadow: 0 0 5px var(--troiqizeme-color);
+}
+.cv a:hover {
+    color: var(--troiqizeme-color);
+    text-shadow: #1530ab 0 0 10px;
+    text-decoration: dotted underline var(--troiqizeme-color);
 }
 /* =========================
         Footer
