@@ -646,12 +646,20 @@ body.dark{
   margin-top: 30px;
   margin-bottom: 30px;
 }
+.information h3 {
+  color: var(--primary-color);
+  font-size: 1.3em;
+  font-weight: 800;
+  margin-left: 0px;
+  margin-bottom: 3px;
+}
 .information p {
+  margin-top: 0px;
   font-size: 0.9em;
   width: 93%;
   color: var(--primary-color);
-  text-align: justify;
-  border: var(--troiqizeme-color) 2px solid;
+  border-left: var(--troiqizeme-color) 2px solid;
+  border-top: var(--troiqizeme-color) 2px solid;
   border-radius: 2px;
   padding: 5px;
 }
@@ -1034,5 +1042,8 @@ table {
     }
     .information p{
         width: 60%;
+    }
+    .form {
+        width: 600px;
     }
 }
