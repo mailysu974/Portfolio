@@ -15,7 +15,8 @@
       {
         "nested-interactive": "off"
       }
-    ]
+    ],
+    "no-inline-styles": "off"
   },
   "browserslist": [
     "defaults",
