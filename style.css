@@ -504,7 +504,7 @@ body.dark{
   align-items: center;
   justify-content: center;
   width: 90%;
-  gap: 10px;
+  gap: 9px;
   margin: auto;
   margin-top: 30px;
   margin-bottom: 30px;
@@ -520,13 +520,13 @@ body.dark{
 .competence-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
+  gap: 10px;
   margin-top: 10px;
   margin-bottom: 10px;
 
 }
 .competence-item {
-  margin-left: 20px;
+  margin-left: 17px;
   justify-content: center;
   gap: 5px;
 }
@@ -674,7 +674,7 @@ body.dark{
   margin-bottom: 20px;
   border: var(--troiqizeme-color) 3px solid;
   background-color: #dee2e6;
-  width: 400px;
+  width: 350px;
 }
 .form h2 {
   display: flex;
@@ -778,7 +778,7 @@ input.invalid {
     margin-bottom: 30px;
 }
 .cv img {
-    width: 350px;
+    width: 300px;
     border: var(--troiqizeme-color) 3px solid;
     box-shadow: 0 0 0 6px rgba(159,255,107,0.15), 0 8px 32px rgba(0,0,0,0.3);
     object-fit: cover;
@@ -804,10 +804,16 @@ input.invalid {
     font-weight:400;
     text-shadow: 0 0 5px var(--troiqizeme-color);
 }
+.cv a {
+    color: var(--primary-color);
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+}
 .cv a:hover {
     color: var(--troiqizeme-color);
-    text-shadow: #1530ab 0 0 10px;
-    text-decoration: dotted underline var(--troiqizeme-color);
+    text-shadow: #1530ab 0 0 2px;
+      text-decoration: underline var(--primary-color);
 }
 /* =========================
         Footer
