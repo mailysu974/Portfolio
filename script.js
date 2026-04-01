@@ -49,3 +49,150 @@ scrollToTopButton.addEventListener("click", () => {
     behavior: "smooth"
   });
 });
+/*-------------------------form---------------------------------*/
+//Récuperer le formulaire
+const form = document.getElementById('inscriptionForm');
+//Récupereation des champs du formulaire
+const prenom = document.getElementById('prenom');
+const nom = document.getElementById('nom');
+const email = document.getElementById('email');
+const telephone = document.getElementById('telephone');
+const messages = document.getElementById('messages');
+//Récupération des messages d'erreur
+const errorPrenom = document.getElementById('error-prenom');
+const errorNom = document.getElementById('error-nom');
+const errorEmail = document.getElementById('error-email');
+const errorTelephone = document.getElementById('error-telephone');
+const errorMessage = document.getElementById('error-message');
+
+//================================
+//EXPRESSIONS RÉGULIÈRES
+//================================
+const regexNom = /^[a-zA-ZÀ-ÿ\s\-']{2,}$/;
+const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const regexTelephone = /^0[1-9](\d{8})$/;
+
+//================================
+//FONCTIONS UTILITAIRES
+//================================
+function afficherErreur(input, errorElement, message) {
+    input.classList.add('invalid');
+    input.classList.remove('valid');
+    errorElement.textContent = message;
+}
+
+function afficherSucces(input, errorElement) {
+    input.classList.add('valid');
+    input.classList.remove('invalid');
+    errorElement.textContent = '';
+}
+//================================
+//FONCTIONS DE VALIDATION
+//================================
+const messagesValide = validerMessage();
+function validerPrenom() {
+    const valeur = prenom.value.trim();
+    if (valeur === '') {
+        afficherErreur(prenom, errorPrenom, '⚠️ Le prénom est obligatoire.');
+        return false;
+    }
+    if(valeur.length < 2){
+        afficherErreur(prenom, errorPrenom, '⚠️ Le prénom doit contenir au moins 2 caractères.');
+        return false;
+    }
+    if (!regexNom.test(valeur)) {
+        afficherErreur(prenom, errorPrenom, '⚠️ Le prénom contient des caractères invalides.');
+        return false;
+    }
+    afficherSucces(prenom, errorPrenom);
+    return true;
+}
+
+function validerNom() {
+    const valeur = nom.value.trim();
+    if (valeur === '') {
+        afficherErreur(nom, errorNom, '⚠️ Le nom est obligatoire.');
+        return false;
+    }
+    if(valeur.length < 2){
+        afficherErreur(nom, errorNom, '⚠️ Le nom doit contenir au moins 2 caractères.');
+        return false;
+    }
+    if (!regexNom.test(valeur)) {
+        afficherErreur(nom, errorNom, '⚠️ Le nom contient des caractères invalides.');
+        return false;
+    }
+    afficherSucces(nom, errorNom);
+    return true;
+}
+
+function validerEmail() {
+    const valeur = email.value.trim(); 
+    if (valeur === '') {
+        afficherErreur(email, errorEmail, '⚠️ L\'email est obligatoire.');
+        return false;
+    }
+    if (!regexEmail.test(valeur)) {
+        afficherErreur(email, errorEmail, '⚠️ L\'email n\'est pas valide.');
+        return false;
+    }
+    afficherSucces(email, errorEmail);
+    return true;
+}
+function validerTelephone(){
+    const valeur = telephone.value.trim();
+    if(valeur === ''){
+        afficherErreur(telephone, errorTelephone, '⚠️ Le numéro de téléphone est obligatoire.');
+        return false;
+    }
+    const telephoneClean = valeur.replace(/[\s\-]/g, '');
+    if(!regexTelephone.test(telephoneClean)){
+        afficherErreur(telephone, errorTelephone, '⚠️ Le téléphone doit contenir 10 chiffres (ex: 0612345678).');
+        return false;
+    }
+    afficherSucces(telephone, errorTelephone);
+    return true;
+}
+function validerMessage() {
+    afficherSucces(messages, errorMessage);
+    return true; // toujours valide, champ facultatif
+}
+
+// ========================================
+// VALIDATION EN TEMPS RÉEL
+// ========================================
+prenom.addEventListener('blur', validerPrenom);
+nom.addEventListener('blur', validerNom);
+email.addEventListener('blur', validerEmail);
+telephone.addEventListener('blur', validerTelephone);
+messages.addEventListener('blur', validerMessage);
+
+// ========================================
+// GESTION DE LA SOUMISSION
+// ========================================
+form.addEventListener('submit', function(e) {
+    e.preventDefault();
+   
+    const prenomValide = validerPrenom();
+    const nomValide = validerNom();
+    const emailValide = validerEmail();
+    const telephoneValide = validerTelephone();
+    const messagesValide = validerMessage();
+
+    const toutValide = prenomValide && nomValide && emailValide && telephoneValide && messagesValide;
+    if (toutValide) {
+        document.getElementById('successMessage').style.display = 'block';
+        form.style.display = 'none';
+    } else {
+        const premiereErreur = document.querySelector('.invalid');
+        if (premiereErreur) {
+            premiereErreur.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            premiereErreur.focus();
+        }
+    }
+});
+
+// ========================================
+// INITIALISATION
+// ========================================
+console.log('Formulaire de validation chargé avec succès !');
