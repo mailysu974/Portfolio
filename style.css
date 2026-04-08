@@ -650,12 +650,13 @@ body.dark{
   color: var(--primary-color);
   font-size: 1.3em;
   font-weight: 800;
-  margin-left: 0px;
+  margin-left: 5px;
   margin-bottom: 3px;
 }
 .information p {
   margin-top: 0px;
   font-size: 0.9em;
+  margin-left: 10px;
   width: 93%;
   color: var(--primary-color);
   border-left: var(--troiqizeme-color) 2px solid;
