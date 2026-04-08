@@ -626,6 +626,7 @@ body.dark{
   opacity: 0.6;
   transform: translate(10px, -10px);
 }
+
 /* =========================
         Main A propos
         ========================= */
@@ -857,11 +858,20 @@ footer {
     padding-top: 20px;
     margin-bottom: 15px;
 }
+.logos .card ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
 .mentions {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
+     margin-left: 10%;
+     margin-bottom: 15px;
 }
 .contact {
     display: flex;
@@ -924,18 +934,18 @@ table {
     footer {
         flex-direction: row;
         align-items: center;
-        justify-content: space-around;
-        gap: 20px;
         text-align: center;
-        padding: 30px 40px;
+        justify-content: center;
     }
  
     .logos {
-        margin-left: -40px;
         flex: 1;
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
     }
  
     /* Icônes réseaux sociaux alignées horizontalement */
@@ -944,7 +954,6 @@ table {
         flex-direction: row;
         justify-content: center;
         align-items: center;
-        gap: 20px;
         padding: 0;
         list-style: none;
     }
@@ -992,9 +1001,11 @@ table {
         flex: 1;
         flex-direction: row;
         justify-content: center;
-        align-items: flex-start;
-        gap: 40px;
-        width: auto;
+        gap: 190px;
+         margin-left: -80px;
+         margin-right: 2
+         3cqw;
+         margin-bottom: 0;
     }
  
     .contact {
@@ -1041,8 +1052,12 @@ table {
         flex-direction: row;
         gap: 40px;
     }
+    .photo{
+        width: 300px;
+        margin-left: 15px;
+    }
     .information p{
-        width: 60%;
+        width: 90%;
     }
     .form {
         width: 600px;
