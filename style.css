@@ -823,12 +823,15 @@ input.invalid {
 footer {
     display: flex;
     align-items: center;
+    justify-content: center;
     font-family: 'Poppins', sans-serif;
     background-color: var(--primary-color);
     width: 100%;
-    min-height: 260px;
+    min-height: 200px;
     color: var(--secondary-color);
     gap: 60px;
+    position: relative;
+    bottom: 0;
 }
 .logos {
     margin-left: 2%;
@@ -836,14 +839,14 @@ footer {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding-top: 20px;
+    padding-top: 10px;
     margin-bottom: 15px;
 }
 .logos .card ul{
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-left: 20px;
+    margin-left: 0px;
     gap: 10px;
 }
 .mentions {
@@ -916,17 +919,16 @@ table {
         flex-direction: row;
         align-items: center;
         text-align: center;
-        justify-content: center;
+        justify-content: space-between;
     }
  
     .logos {
-        flex: 1;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         padding: 0;
-        margin: 0;
+        margin: 15px;
     }
  
     /* Icônes réseaux sociaux alignées horizontalement */
@@ -953,14 +955,14 @@ table {
     }
  
     .iso-pro:hover .svg {
-        transform: translateY(-3px) scale(1.12);
+        transform: translateY(-2px) scale(1.12);
         box-shadow: 0 10px 10px rgba(159, 255, 107, 0.4);
         fill: var(--troiqizeme-color);
     }
  
     .iso-pro .text {
         position: absolute;
-        bottom: -22px;
+        bottom: -20px;
         left: 50%;
         transform: translateX(-50%);
         font-size: 0.65em;
@@ -982,10 +984,8 @@ table {
         flex: 1;
         flex-direction: row;
         justify-content: center;
-        gap: 190px;
-         margin-left: -80px;
-         margin-right: 2
-         3cqw;
+        gap: 180px;
+        margin-right: 40px;
          margin-bottom: 0;
     }
  
@@ -1023,11 +1023,9 @@ table {
         width: 100%;
     }
  
-    .mention {
-        text-align: center;
-    }
     .information p {
         width: 80%;
+        font-size: 18px;
     }
     .information {
         flex-direction: row;
@@ -1042,6 +1040,9 @@ table {
     }
     .form {
         width: 600px;
+    }
+    .competence{
+        width: 70%;
     }
 } 
 @media (min-width: 1024px) {
