@@ -294,15 +294,15 @@ body.dark{
     width: 30px;
     position: absolute;
     color: var(--secondary-color);
-    top: 4px;
-    right: 8px;
+    top: 3.5px;
+    right: 7px;
 }
 
 .sun{
   display: none;
   width: 30px;
   position: absolute;
-  top: 4px;
+  top: 3px;
   right: 7px;
 }
 /* From Uiverse.io by xXJollyHAKERXx */ 
@@ -829,8 +829,7 @@ footer {
     width: 100%;
     min-height: 200px;
     color: var(--secondary-color);
-    gap: 60px;
-    position: relative;
+    gap: 50px;
     bottom: 0;
 }
 .logos {
@@ -1056,4 +1055,4 @@ table {
         background-image: url('./Resource/banniere_portfolio_mailys_web.svg');
         min-height: 500px;
     }
-}
+  }
