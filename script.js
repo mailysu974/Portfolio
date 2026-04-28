@@ -8,7 +8,7 @@ function toggleNav() {
   navigation.classList.toggle("active");
 }
 
-/*------------------------Darkmode---------------------------------------------*/
+/*------------------Darkmode---------------------------------------------*/
 const darkModeButton = document.querySelectorAll(".darkmode");
 const sunIcon = document.querySelectorAll(".sun");
 const moonIcon = document.querySelectorAll(".moon");
@@ -213,3 +213,15 @@ form.addEventListener('submit', function (e) {
 });
 
 console.log('Formulaire de validation chargé avec succès !');
+const tabBtns = document.querySelectorAll('.tab-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                projectCards.forEach(card => {
+                    card.classList.toggle('hidden', filter !== 'all' && card.dataset.type !== filter);
+                });
+            });
+        });
