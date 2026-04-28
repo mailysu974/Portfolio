@@ -8,22 +8,50 @@ function toggleNav() {
   navigation.classList.toggle("active");
 }
 
+document.addEventListener("click", function (e) {
+  const isOpen = navigation.classList.contains("active");
+  const clickedInsideNav = navigation.closest("aside").contains(e.target);
+  const clickedHamburger = hamburgerButton.contains(e.target);
+
+  if (isOpen && !clickedInsideNav && !clickedHamburger) {
+    hamburgerButton.classList.remove("active");
+    navigation.classList.remove("active");
+  }
+});
+
 /*------------------Darkmode---------------------------------------------*/
 const darkModeButton = document.querySelectorAll(".darkmode");
 const sunIcon = document.querySelectorAll(".sun");
 const moonIcon = document.querySelectorAll(".moon");
+
+function applyDarkMode(isDark) {
+    if (isDark) {
+        document.body.classList.add("dark");
+        document.body.classList.remove("light");
+    } else {
+        document.body.classList.remove("dark");
+        document.body.classList.add("light");
+    }
+    sunIcon.forEach(icon => {
+        icon.style.display = isDark ? "block" : "none";
+    });
+    moonIcon.forEach(icon => {
+        icon.style.display = isDark ? "none" : "block";
+    });
+}
+
+// Appliquer la préférence sauvegardée au chargement de la page
+const savedDarkMode = localStorage.getItem("darkMode") === "true";
+applyDarkMode(savedDarkMode);
+
 darkModeButton.forEach(button => {
-  button.addEventListener("click", toggleDarkMode);
+    button.addEventListener("click", toggleDarkMode);
 });
 
 function toggleDarkMode() {
-    document.body.classList.toggle("dark");
-    sunIcon.forEach(icon => {
-        icon.style.display = document.body.classList.contains("dark") ? "block" : "none";
-    });
-    moonIcon.forEach(icon => {
-        icon.style.display = document.body.classList.contains("dark") ? "none" : "block";
-    });
+    const isDark = !document.body.classList.contains("dark");
+    applyDarkMode(isDark);
+    localStorage.setItem("darkMode", isDark);
 }
 
 /*------------------------Pop bubble-------------------------------*/
