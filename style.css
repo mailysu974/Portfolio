@@ -887,13 +887,23 @@ body.dark .tab-btn.active { color: #fff; }
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   display: flex;
   flex-direction: column;
+
 }
 .project-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
   border-color: var(--blue-light);
 }
-
+.card-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.card-btn{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
 .card-banner {
   height: 5px;
   background: linear-gradient(90deg, var(--blue-dark) 0%, var(--blue-light) 100%);
