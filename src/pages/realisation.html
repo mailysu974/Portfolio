@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Réalisations</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+</head>
+<body class="light">
+    <header>
+        <!-- ================================================
+             MENU DESKTOP — barre horizontale visible à partir de md (768px)
+             Le hamburger + panneau coulissant restent réservés au mobile/tablette
+        ================================================ -->
+        <div class="desktop-nav hidden md:grid grid-cols-3 items-center pl-16 pr-2">
+            <a href="./index.html" class="flex items-center gap-3">
+                <img src="../../Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
+                <span class="font-serif text-white text-lg tracking-wide">Hoarau Maïlys</span>
+            </a>
+
+            <nav class="flex items-center gap-8 justify-self-center">
+                <a href="./index.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Accueil</a>
+                <a href="./competence.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Compétences</a>
+                <a href="./realisation.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Réalisation</a>
+                <a href="./projet-stage.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Projet/Stage</a>
+                <a href="./cv.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Cv</a>
+                <a href="./contact.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+            </nav>
+
+        </div>
+
+        <button aria-label="toggle curtain navigation" class="nav-toggler md:hidden">
+            <span class="line l1"></span><span class="line l2"></span><span class="line l3"></span>
+        </button>
+        <aside>
+           <nav class="nav">
+                <img class="avatar" src="../../Resource/Avatar.jpg" alt="avatar">
+                <p class="nav-username font-serif text-lg md:text-xl">Hoarau Maïlys</p>
+                <p class="nav-role font-sans text-xs md:text-sm">Étudiante en informatique</p>
+                <div class="navigation">
+                    <h3 class="nav-title font-sans text-[10px] md:text-xs">Navigation</h3>
+                    <a href="./index.html" class="font-sans text-sm md:text-base">Accueil</a>
+                    <a href="./competence.html" class="font-sans text-sm md:text-base">Compétences</a>
+                    <a href="./realisation.html" class="font-sans text-sm md:text-base">Réalisation</a>
+                    <a href="./projet-stage.html" class="font-sans text-sm md:text-base">Projet/Stage</a>
+                    <a href="./cv.html" class="font-sans text-sm md:text-base">Cv</a>
+                    <a href="./contact.html" class="font-sans text-sm md:text-base">Contact</a>
+                    <!-- From Uiverse.io by Javierrocadev --> 
+                    <button class="group hover:bg-sky-600 relative bg-sky-700 rounded text-neutral-50 duration-500 font-bold flex justify-start gap-2 items-center p-2 pr-6">
+                        <a href="https://www.linkedin.com/in/mailys-hoarau-4b349a359"><svg
+                            class="w-10 h-8 fill-neutral-50"
+                            height="100"
+                            preserveAspectRatio="xMidYMid meet"
+                            viewBox="0 0 100 100"
+                            width="100"
+                            x="0"
+                            xmlns="http://www.w3.org/2000/svg"
+                            y="0"
+                        >
+                            <path
+                            d="M92.86,0H7.12A7.17,7.17,0,0,0,0,7.21V92.79A7.17,7.17,0,0,0,7.12,100H92.86A7.19,7.19,0,0,0,100,92.79V7.21A7.19,7.19,0,0,0,92.86,0ZM30.22,85.71H15.4V38H30.25V85.71ZM22.81,31.47a8.59,8.59,0,1,1,8.6-8.59A8.6,8.6,0,0,1,22.81,31.47Zm63,54.24H71V62.5c0-5.54-.11-12.66-7.7-12.66s-8.91,6-8.91,12.26V85.71H39.53V38H53.75v6.52H54c2-3.75,6.83-7.7,14-7.7,15,0,17.79,9.89,17.79,22.74Z"
+                            ></path>
+                        </svg>
+                        <span class="border-l-2 px-1 text-sm md:text-base">Hoarau Maïlys</span>
+                        </a>
+                    </button>
+                    <button
+                    class="group flex justify-center items-center gap-2 group-hover:before:duration-500 group-hover:after:duration-500 after:duration-500 hover:border-neutral-900 duration-500 hover:duration-500 underline underline-offset-2 hover:underline hover:underline-offset-4 origin-left hover:decoration-2 hover:text-neutral-300 relative bg-neutral-900 px-10 py-4 border text-left p-3 text-gray-50 text-base font-bold rounded-lg overflow-hidden after:absolute after:z-10 after:w-12 after:h-12 after:content[''] after:bg-sky-900 after:-left-8 after:top-8 after:rounded-full after:blur-lg hover:after:animate-pulse"
+                    >
+                    <a href="https://github.com/mailysu974">
+                    <svg
+                        class="w-6 h-6 fill-neutral-50"
+                        height="100"
+                        preserveAspectRatio="xMidYMid meet"
+                        viewBox="0 0 100 100"
+                        width="100"
+                        x="0"
+                        xmlns="http://www.w3.org/2000/svg"
+                        y="0"
+                    >
+                        <path
+                        class="svg-fill-primary"
+                        d="M50,1.23A50,50,0,0,0,34.2,98.68c2.5.46,3.41-1.09,3.41-2.41s0-4.33-.07-8.5c-13.91,3-16.84-6.71-16.84-6.71-2.28-5.77-5.55-7.31-5.55-7.31-4.54-3.1.34-3,.34-3,5,.35,7.66,5.15,7.66,5.15C27.61,83.5,34.85,81.3,37.7,80a10.72,10.72,0,0,1,3.17-6.69C29.77,72.07,18.1,67.78,18.1,48.62A19.34,19.34,0,0,1,23.25,35.2c-.52-1.26-2.23-6.34.49-13.23,0,0,4.19-1.34,13.75,5.13a47.18,47.18,0,0,1,25,0C72.07,20.63,76.26,22,76.26,22c2.72,6.89,1,12,.49,13.23a19.28,19.28,0,0,1,5.14,13.42c0,19.21-11.69,23.44-22.83,24.67,1.8,1.55,3.4,4.6,3.4,9.26,0,6.69-.06,12.08-.06,13.72,0,1.34.9,2.89,3.44,2.4A50,50,0,0,0,50,1.23Z"
+                        ></path>
+                    </svg>
+                    Github
+                    </a>
+                    </button>
+                </div>
+            </nav>
+        </aside>
+        <div class="spinner">
+            <div class="spinner1"></div>
+
+                <button class="darkmode" aria-label="toggle dark mode">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+                    </svg>
+                </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="realisation-hero">
+            <div class="hero-eyebrow text-xs sm:text-sm"><span class="hero-eyebrow-dot"></span>Portfolio</div>
+            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl">Mes <em>Réalisations</em></h1>
+            <p class="font-sans text-sm sm:text-base md:text-lg">Découvrez mes projets professionnels et personnels, réalisés au fil de ma formation en informatique.</p>
+        </div>
+
+        <div class="realisation-body">
+            <div class="tabs">
+                <button class="tab-btn active text-sm sm:text-base" data-filter="all">Tous</button>
+                <button class="tab-btn text-sm sm:text-base" data-filter="pro">Professionnels</button>
+                <button class="tab-btn text-sm sm:text-base" data-filter="perso">Personnels</button>
+            </div>
+            <div class="cards-grid">
+                <div class="project-card" data-type="perso">
+                    <div class="card-banner perso"></div>
+                    <div class="card-body">
+                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
+                        <h2 class="card-title font-serif text-lg sm:text-xl">Portfolio</h2>
+                        <p class="card-desc font-sans text-sm sm:text-base">Création de ce portfolio en HTML, CSS et JavaScript pour présenter mes compétences, réalisations et mon parcours.</p>
+                        <div class="card-tags"><span class="tag text-xs sm:text-sm">HTML</span><span class="tag text-xs sm:text-sm">CSS</span><span class="tag text-xs sm:text-sm">JavaScript</span></div>
+                    </div>
+                    <div class="card-btn">
+                        <div class="card-footer">
+                            <a href="https://portfolio-mailys.netlify.app/" class="card-link perso text-sm sm:text-base">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                                Voir le projet
+                            </a>
+                        </div>
+                        <div class="card-code">
+                            <a href="https://github.com/mailysu974" class="card-link perso text-sm sm:text-base" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
+                                Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!--
+                <div class="project-card" data-type="perso">
+                    <div class="card-banner perso"></div>
+                    <div class="card-body">
+                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
+                        <h2 class="card-title">Projet Personnel</h2>
+                        <p class="card-desc">Description de votre projet personnel — ajoutez ici les détails, les technologies utilisées et les objectifs atteints.</p>
+                        <div class="card-tags"><span class="tag">Python</span><span class="tag">SQL</span></div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="card-link perso">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                            Voir le projet
+                        </a>
+                    </div>
+                </div>
+                -->
+                <div class="project-card" data-type="perso">
+                    <div class="card-banner perso"></div>
+                    <div class="card-body">
+                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
+                        <h2 class="card-title font-serif text-lg sm:text-xl">Site vitrine pour un restaurant</h2>
+                        <p class="card-desc font-sans text-sm sm:text-base">Développement d'un site web responsive pour un restaurant local, mettant en avant ses plats et services.</p>
+                        <div class="card-tags"><span class="tag text-xs sm:text-sm">HTML</span><span class="tag text-xs sm:text-sm">CSS</span></div>
+                    </div>
+                    <div class="card-btn">
+                        <div class="card-footer">
+                            <a href="https://tpmailys.netlify.app/" class="card-link perso text-sm sm:text-base">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                                Voir le projet
+                            </a>
+                        </div>
+                        <div class="card-code">
+                            <a href="https://github.com/mailysu974/Site_Vitrine_Restaurant" class="card-link perso text-sm sm:text-base" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
+                                Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet professionnel : stage chez Mael Corp -->
+                <div class="project-card" data-type="pro">
+                    <div class="card-banner"></div>
+                    <div class="card-body">
+                        <span class="card-type"><span class="card-type-dot"></span>Stage professionnel</span>
+                        <h2 class="card-title font-serif text-lg sm:text-xl">Interface de facturation — Mael Corp</h2>
+                        <p class="card-desc font-sans text-sm sm:text-base">Développement d'une interface de facturation en Next.js / TypeScript lors de mon stage chez Mael Corp, à Nice.</p>
+                        <div class="card-tags"><span class="tag text-xs sm:text-sm">Next.js</span><span class="tag text-xs sm:text-sm">TypeScript</span><span class="tag text-xs sm:text-sm">Supabase</span></div>
+                    </div>
+                    <div class="card-btn">
+                        <div class="card-footer">
+                            <a href="./projet-stage.html" class="card-link text-sm sm:text-base">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
+                                Voir le détail du stage
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="scroll-to-top" aria-label="scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" /></svg>
+    </button>
+    <footer>
+
+        <!-- Informations légales et coordonnées -->
+        <div class="mention">
+            <p class="font-sans text-xs md:text-sm"><a href="./Mentions.html">Mentions légales</a><br>© 2026 Hoarau Maïlys — Tous droits réservés.</p>
+        </div>
+        <div class="logos hidden md:flex">
+            <div class="card">
+                <ul>
+                    <li class="iso-pro">
+                        <a href="https://www.linkedin.com/in/mailys-hoarau-4b349a359" aria-label="LinkedIn" target="_blank" rel="noopener">
+                            <div class="svg">
+                                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M92.86,0H7.12A7.17,7.17,0,0,0,0,7.21V92.79A7.17,7.17,0,0,0,7.12,100H92.86A7.19,7.19,0,0,0,100,92.79V7.21A7.19,7.19,0,0,0,92.86,0ZM30.22,85.71H15.4V38H30.25V85.71ZM22.81,31.47a8.59,8.59,0,1,1,8.6-8.59A8.6,8.6,0,0,1,22.81,31.47Zm63,54.24H71V62.5c0-5.54-.11-12.66-7.7-12.66s-8.91,6-8.91,12.26V85.71H39.53V38H53.75v6.52H54c2-3.75,6.83-7.7,14-7.7,15,0,17.79,9.89,17.79,22.74Z"/></svg>
+                            </div>
+                            <span class="text">LinkedIn</span>
+                            <span></span><span></span><span></span>
+                        </a>
+                    </li>
+                    <li class="iso-pro">
+                        <a href="https://github.com/mailysu974" aria-label="GitHub" target="_blank" rel="noopener">
+                            <div class="svg">
+                                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50,1.23A50,50,0,0,0,34.2,98.68c2.5.46,3.41-1.09,3.41-2.41s0-4.33-.07-8.5c-13.91,3-16.84-6.71-16.84-6.71-2.28-5.77-5.55-7.31-5.55-7.31-4.54-3.1.34-3,.34-3,5,.35,7.66,5.15,7.66,5.15C27.61,83.5,34.85,81.3,37.7,80a10.72,10.72,0,0,1,3.17-6.69C29.77,72.07,18.1,67.78,18.1,48.62A19.34,19.34,0,0,1,23.25,35.2c-.52-1.26-2.23-6.34.49-13.23,0,0,4.19-1.34,13.75,5.13a47.18,47.18,0,0,1,25,0C72.07,20.63,76.26,22,76.26,22c2.72,6.89,1,12,.49,13.23a19.28,19.28,0,0,1,5.14,13.42c0,19.21-11.69,23.44-22.83,24.67,1.8,1.55,3.4,4.6,3.4,9.26,0,6.69-.06,12.08-.06,13.72,0,1.34.9,2.89,3.44,2.4A50,50,0,0,0,50,1.23Z"/></svg>
+                            </div>
+                            <span class="text">GitHub</span>
+                            <span></span><span></span><span></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="../script.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+              sans: ['"DM Sans"', 'Lato', 'Helvetica', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+</body>
+</html>
