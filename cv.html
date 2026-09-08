@@ -3,11 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio — Réalisations</title>
-    <link rel="stylesheet" href="../style.css">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="src/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+      rel="stylesheet"
+    />
+    
 </head>
 <body class="light">
     <header>
@@ -17,7 +21,7 @@
         ================================================ -->
         <div class="desktop-nav hidden md:grid grid-cols-3 items-center pl-16 pr-2">
             <a href="./index.html" class="flex items-center gap-3">
-                <img src="../../Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
+                <img src="Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
                 <span class="font-serif text-white text-lg tracking-wide">Hoarau Maïlys</span>
             </a>
 
@@ -32,12 +36,16 @@
 
         </div>
 
+        
         <button aria-label="toggle curtain navigation" class="nav-toggler md:hidden">
-            <span class="line l1"></span><span class="line l2"></span><span class="line l3"></span>
+        <span class="line l1"></span>
+        <span class="line l2"></span>
+        <span class="line l3"></span>
         </button>
+
         <aside>
            <nav class="nav">
-                <img class="avatar" src="../../Resource/Avatar.jpg" alt="avatar">
+                <img class="avatar" src="Resource/Avatar.jpg" alt="avatar">
                 <p class="nav-username font-serif text-lg md:text-xl">Hoarau Maïlys</p>
                 <p class="nav-role font-sans text-xs md:text-sm">Étudiante en informatique</p>
                 <div class="navigation">
@@ -92,7 +100,7 @@
                 </div>
             </nav>
         </aside>
-        <div class="spinner">
+         <div class="spinner">
             <div class="spinner1"></div>
 
                 <button class="darkmode" aria-label="toggle dark mode">
@@ -105,112 +113,22 @@
                 </button>
         </div>
     </header>
-
     <main>
-        <div class="realisation-hero">
-            <div class="hero-eyebrow text-xs sm:text-sm"><span class="hero-eyebrow-dot"></span>Portfolio</div>
-            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl">Mes <em>Réalisations</em></h1>
-            <p class="font-sans text-sm sm:text-base md:text-lg">Découvrez mes projets professionnels et personnels, réalisés au fil de ma formation en informatique.</p>
-        </div>
-
-        <div class="realisation-body">
-            <div class="tabs">
-                <button class="tab-btn active text-sm sm:text-base" data-filter="all">Tous</button>
-                <button class="tab-btn text-sm sm:text-base" data-filter="pro">Professionnels</button>
-                <button class="tab-btn text-sm sm:text-base" data-filter="perso">Personnels</button>
+        <section class="cv">
+            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl">Mon CV</h1>
+            <h2 class="font-sans text-sm sm:text-base">(Curriculum Vitae)</h2>
+            <div class="cv-content">
+               <img src="Resource/CV.png" alt="CV">
+               <a href="Resource/Cv Maïlys Hoarau.docx" download="CV Maïlys Hoarau.docx" class="download-btn text-sm sm:text-base">Télécharger mon CV</a>
             </div>
-            <div class="cards-grid">
-                <div class="project-card" data-type="perso">
-                    <div class="card-banner perso"></div>
-                    <div class="card-body">
-                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
-                        <h2 class="card-title font-serif text-lg sm:text-xl">Portfolio</h2>
-                        <p class="card-desc font-sans text-sm sm:text-base">Création de ce portfolio en HTML, CSS et JavaScript pour présenter mes compétences, réalisations et mon parcours.</p>
-                        <div class="card-tags"><span class="tag text-xs sm:text-sm">HTML</span><span class="tag text-xs sm:text-sm">CSS</span><span class="tag text-xs sm:text-sm">JavaScript</span></div>
-                    </div>
-                    <div class="card-btn">
-                        <div class="card-footer">
-                            <a href="https://portfolio-mailys.netlify.app/" class="card-link perso text-sm sm:text-base">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                                Voir le projet
-                            </a>
-                        </div>
-                        <div class="card-code">
-                            <a href="https://github.com/mailysu974" class="card-link perso text-sm sm:text-base" target="_blank">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
-                                Code source
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!--
-                <div class="project-card" data-type="perso">
-                    <div class="card-banner perso"></div>
-                    <div class="card-body">
-                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
-                        <h2 class="card-title">Projet Personnel</h2>
-                        <p class="card-desc">Description de votre projet personnel — ajoutez ici les détails, les technologies utilisées et les objectifs atteints.</p>
-                        <div class="card-tags"><span class="tag">Python</span><span class="tag">SQL</span></div>
-                    </div>
-                    <div class="card-footer">
-                        <a href="#" class="card-link perso">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                            Voir le projet
-                        </a>
-                    </div>
-                </div>
-                -->
-                <div class="project-card" data-type="perso">
-                    <div class="card-banner perso"></div>
-                    <div class="card-body">
-                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
-                        <h2 class="card-title font-serif text-lg sm:text-xl">Site vitrine pour un restaurant</h2>
-                        <p class="card-desc font-sans text-sm sm:text-base">Développement d'un site web responsive pour un restaurant local, mettant en avant ses plats et services.</p>
-                        <div class="card-tags"><span class="tag text-xs sm:text-sm">HTML</span><span class="tag text-xs sm:text-sm">CSS</span></div>
-                    </div>
-                    <div class="card-btn">
-                        <div class="card-footer">
-                            <a href="https://tpmailys.netlify.app/" class="card-link perso text-sm sm:text-base">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                                Voir le projet
-                            </a>
-                        </div>
-                        <div class="card-code">
-                            <a href="https://github.com/mailysu974/Site_Vitrine_Restaurant" class="card-link perso text-sm sm:text-base" target="_blank">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
-                                Code source
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projet professionnel : stage chez Mael Corp -->
-                <div class="project-card" data-type="pro">
-                    <div class="card-banner"></div>
-                    <div class="card-body">
-                        <span class="card-type"><span class="card-type-dot"></span>Stage professionnel</span>
-                        <h2 class="card-title font-serif text-lg sm:text-xl">Interface de facturation — Mael Corp</h2>
-                        <p class="card-desc font-sans text-sm sm:text-base">Développement d'une interface de facturation en Next.js / TypeScript lors de mon stage chez Mael Corp, à Nice.</p>
-                        <div class="card-tags"><span class="tag text-xs sm:text-sm">Next.js</span><span class="tag text-xs sm:text-sm">TypeScript</span><span class="tag text-xs sm:text-sm">Supabase</span></div>
-                    </div>
-                    <div class="card-btn">
-                        <div class="card-footer">
-                            <a href="./projet-stage.html" class="card-link text-sm sm:text-base">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                                Voir le détail du stage
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        </section>
     </main>
-
     <button class="scroll-to-top" aria-label="scroll to top">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" /></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" />
+        </svg>
     </button>
-    <footer>
-
+      <footer>
         <!-- Informations légales et coordonnées -->
         <div class="mention">
             <p class="font-sans text-xs md:text-sm"><a href="./Mentions.html">Mentions légales</a><br>© 2026 Hoarau Maïlys — Tous droits réservés.</p>
@@ -240,7 +158,7 @@
             </div>
         </div>
     </footer>
-    <script src="../script.js"></script>
+    <script src="src/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {

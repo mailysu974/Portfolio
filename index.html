@@ -1,25 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <!-- Feuille de styles principale du portfolio -->
-    <link rel="stylesheet" href="../style.css">
-    <!-- Polices Google Fonts : DM Serif Display + DM Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <!-- Feuille de styles principale du portfolio -->
+  <link rel="stylesheet" href="src/style.css">
+  <!-- Polices Google Fonts : DM Serif Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
 </head>
 
-<!-- Classe "light" appliquée par défaut ; le JS bascule en "dark" via le bouton darkmode -->
-<body class="light">
-
-    <!-- ================================================
-         EN-TÊTE — barre supérieure fixe commune à toutes les pages
-         Contient : bouton darkmode mobile, bouton hamburger,
-                    navigation latérale (aside) et bouton darkmode desktop
-    ================================================ -->
+  <!-- Classe "light" appliquée par défaut ; le JS bascule en "dark" via le bouton darkmode -->
+  <body class="light">
     <header>
         <!-- ================================================
              MENU DESKTOP — barre horizontale visible à partir de md (768px)
@@ -27,7 +21,7 @@
         ================================================ -->
         <div class="desktop-nav hidden md:grid grid-cols-3 items-center pl-16 pr-2">
             <a href="./index.html" class="flex items-center gap-3">
-                <img src="../../Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
+                <img src="Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
                 <span class="font-serif text-white text-lg tracking-wide">Hoarau Maïlys</span>
             </a>
 
@@ -43,21 +37,20 @@
         </div>
 
 
-        <!-- Bouton hamburger — ouvre/ferme le menu latéral (aside) en mobile -->
+        <!-- Bouton hamburger -->
         <button aria-label="toggle curtain navigation" class="nav-toggler md:hidden">
-            <span class="line l1"></span>
-            <span class="line l2"></span>
-            <span class="line l3"></span>
+          <span class="line l1"></span>
+          <span class="line l2"></span>
+          <span class="line l3"></span>
         </button>
 
         <!-- -----------------------------------------------
-             NAVIGATION LATÉRALE (panneau coulissant)
-             Affiche l'avatar, le nom, le rôle et tous les liens
+             NAVIGATION 
         ----------------------------------------------- -->
         <aside>
             <nav class="nav">
                 <!-- Photo de profil / avatar -->
-                <img class="avatar" src="../../Resource/Avatar.jpg" alt="avatar">
+                <img class="avatar" src="Resource/Avatar.jpg" alt="avatar">
                 <p class="nav-username font-serif text-lg md:text-xl">Hoarau Maïlys</p>
                 <p class="nav-role font-sans text-xs md:text-sm">Étudiante en informatique</p>
 
@@ -95,7 +88,7 @@
             </nav>
         </aside>
 
-        <!-- Indicateur de chargement (spinner) + bouton darkmode desktop -->
+        <!-- Indicateur de chargement + bouton darkmode desktop -->
         <div class="spinner">
             <div class="spinner1"></div>
 
@@ -114,60 +107,46 @@
     </header>
 
     <!-- ================================================
-         CONTENU PRINCIPAL — propre à la page Compétences
+         CONTENU PRINCIPAL — propre à la page Accueil
     ================================================ -->
     <main>
-        <!-- Section listant les compétences techniques et créatives -->
-        <div class="competence">
-            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl">Compétences</h1>
 
-            <!-- Grille de catégories de compétences -->
-            <div class="competence-container">
-
-                <!-- Catégorie : langages de programmation maîtrisés -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Langages de programmation</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- HTML</li>
-                        <li>- CSS</li>
-                        <li>- JavaScript</li>
-                        <li>- Python</li>
-                        <li>- SQL</li>
-                    </ul>
-                </div>
-
-                <!-- Catégorie : logiciels et outils de développement -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Outils de développement</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- Git</li>
-                        <li>- Visual Studio Code</li>
-                        <li>- Docker</li>
-                        <li>- WordPress</li>
-                    </ul>
-                </div>
-
-                <!-- Catégorie : frameworks et bibliothèques front-end -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Frameworks et bibliothèques</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- React</li>
-                        <li>- Tailwind CSS</li>
-                        <li>- Bootstrap</li>
-                    </ul>
-                </div>
-
-                <!-- Catégorie : logiciels de design graphique et UI -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Compétences en design</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- Adobe Photoshop</li>
-                        <li>- Adobe Illustrator</li>
-                        <li>- Figma</li>
-                    </ul>
-                </div>
+        <!-- Bannière animée avec bulles décoratives -->
+        <div class="banner">
+            <div class="container-bubble">
+                <!-- Chaque .bubble contient 5 <span> représentant des particules animées -->
+                <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
             </div>
         </div>
+
+        <!-- Section de présentation personnelle -->
+        <section class="information">
+            <!-- Photo de profil principale -->
+            <img class="photo" src="Resource/Photo_Maïlys.jpeg" alt="photo">
+            <!-- Texte de présentation "Qui suis-je ?" -->
+            <div class="apropos">
+                <h3 class="font-serif text-2xl sm:text-3xl md:text-4xl">Qui suis-je ?</h3>
+                <p class="font-sans text-sm sm:text-base md:text-lg leading-relaxed">Eleve en informatique je suis passionnée par le développement et je souhaite contribuer à des projets innovants.<br>
+                    Je suis motivée, curieuse et toujours prête à apprendre de nouvelles technologies pour améliorer mes compétences et créer des solutions efficaces.<br>
+                </p>
+            </div>
+        </section>
+        <section class="information">
+            <!-- Logo Iris -->
+            <img class="ecole" src="Resource/IRIS.png" alt="photo">
+            <!-- Texte de présentation "Mes étude ?" -->
+            <div class="apropos">
+                <h3 class="font-serif text-2xl sm:text-3xl md:text-4xl">Mes études</h3>
+                <p class="font-sans text-sm sm:text-base md:text-lg leading-relaxed">Je prépare un BTS SIO option SLAM (Solutions Logicielles et Applications Métiers), en 2ème année, à l'école IRIS de Nice.</p>
+
+                <p class="font-sans text-sm sm:text-base md:text-lg leading-relaxed">Cette formation m'apprend à développer des applications, concevoir des bases de données et sécuriser des services informatiques, à travers des projets concrets et des mises en situation professionnelle.</p>
+
+            </div>
+        </section>
     </main>
 
     <!-- Bouton flottant pour remonter en haut de la page -->
@@ -213,7 +192,7 @@
         </div>
     </footer>
 
-    <script src="../script.js"></script>
+    <script src="src/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -227,6 +206,5 @@
         },
       };
     </script>
-</body>
-
+  </body>
 </html>

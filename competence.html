@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio — Mentions légales</title>
+    <title>Portfolio</title>
     <!-- Feuille de styles principale du portfolio -->
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="src/style.css">
     <!-- Polices Google Fonts : DM Serif Display + DM Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,6 +17,8 @@
 
     <!-- ================================================
          EN-TÊTE — barre supérieure fixe commune à toutes les pages
+         Contient : bouton darkmode mobile, bouton hamburger,
+                    navigation latérale (aside) et bouton darkmode desktop
     ================================================ -->
     <header>
         <!-- ================================================
@@ -25,7 +27,7 @@
         ================================================ -->
         <div class="desktop-nav hidden md:grid grid-cols-3 items-center pl-16 pr-2">
             <a href="./index.html" class="flex items-center gap-3">
-                <img src="../../Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
+                <img src="Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
                 <span class="font-serif text-white text-lg tracking-wide">Hoarau Maïlys</span>
             </a>
 
@@ -40,21 +42,29 @@
 
         </div>
 
+
+        <!-- Bouton hamburger — ouvre/ferme le menu latéral (aside) en mobile -->
         <button aria-label="toggle curtain navigation" class="nav-toggler md:hidden">
             <span class="line l1"></span>
             <span class="line l2"></span>
             <span class="line l3"></span>
         </button>
 
+        <!-- -----------------------------------------------
+             NAVIGATION LATÉRALE (panneau coulissant)
+             Affiche l'avatar, le nom, le rôle et tous les liens
+        ----------------------------------------------- -->
         <aside>
             <nav class="nav">
-                <img class="avatar" src="../../Resource/Avatar.jpg" alt="avatar">
+                <!-- Photo de profil / avatar -->
+                <img class="avatar" src="Resource/Avatar.jpg" alt="avatar">
                 <p class="nav-username font-serif text-lg md:text-xl">Hoarau Maïlys</p>
                 <p class="nav-role font-sans text-xs md:text-sm">Étudiante en informatique</p>
 
                 <div class="navigation">
                     <h3 class="nav-title font-sans text-[10px] md:text-xs">Navigation</h3>
 
+                    <!-- Liens internes du portfolio -->
                     <a href="./index.html" class="font-sans text-sm md:text-base">Accueil</a>
                     <a href="./competence.html" class="font-sans text-sm md:text-base">Compétences</a>
                     <a href="./realisation.html" class="font-sans text-sm md:text-base">Réalisation</a>
@@ -62,6 +72,7 @@
                     <a href="./cv.html" class="font-sans text-sm md:text-base">Cv</a>
                     <a href="./contact.html" class="font-sans text-sm md:text-base">Contact</a>
 
+                    <!-- Bouton LinkedIn (lien externe) — style Uiverse.io -->
                     <button class="group hover:bg-sky-600 relative bg-sky-700 rounded text-neutral-50 duration-500 font-bold flex justify-start gap-2 items-center p-2 pr-6">
                         <a href="https://www.linkedin.com/in/mailys-hoarau-4b349a359">
                             <svg class="w-10 h-8 fill-neutral-50" height="100" preserveAspectRatio="xMidYMid meet" viewBox="0 0 100 100" width="100" x="0" xmlns="http://www.w3.org/2000/svg" y="0">
@@ -71,6 +82,7 @@
                         </a>
                     </button>
 
+                    <!-- Bouton GitHub (lien externe) — style Uiverse.io -->
                     <button class="group flex justify-center items-center gap-2 group-hover:before:duration-500 group-hover:after:duration-500 after:duration-500 hover:border-neutral-900 duration-500 hover:duration-500 underline underline-offset-2 hover:underline hover:underline-offset-4 origin-left hover:decoration-2 hover:text-neutral-300 relative bg-neutral-900 px-10 py-4 border text-left p-3 text-gray-50 text-base font-bold rounded-lg overflow-hidden after:absolute after:z-10 after:w-12 after:h-12 after:content[''] after:bg-sky-900 after:-left-8 after:top-8 after:rounded-full after:blur-lg hover:after:animate-pulse">
                         <a href="https://github.com/mailysu974">
                             <svg class="w-6 h-6 fill-neutral-50" height="100" preserveAspectRatio="xMidYMid meet" viewBox="0 0 100 100" width="100" x="0" xmlns="http://www.w3.org/2000/svg" y="0">
@@ -83,12 +95,17 @@
             </nav>
         </aside>
 
+        <!-- Indicateur de chargement (spinner) + bouton darkmode desktop -->
         <div class="spinner">
             <div class="spinner1"></div>
+
+            <!-- Bouton bascule clair/sombre — version desktop, affiché dans le spinner -->
             <button class="darkmode" aria-label="toggle dark mode">
+                <!-- Icône lune -->
                 <svg class="moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
                 </svg>
+                <!-- Icône soleil -->
                 <svg class="sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
                 </svg>
@@ -97,107 +114,59 @@
     </header>
 
     <!-- ================================================
-         CONTENU PRINCIPAL — Mentions légales
+         CONTENU PRINCIPAL — propre à la page Compétences
     ================================================ -->
     <main>
-        <div class="legal text-sm sm:text-base">
-            <h1 class="font-serif text-3xl sm:text-4xl">Mentions légales</h1>
-            <p class="legal-updated text-xs sm:text-sm">Dernière mise à jour : septembre 2026</p>
+        <!-- Section listant les compétences techniques et créatives -->
+        <div class="competence">
+            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl">Compétences</h1>
 
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">1. Éditeur du site</h2>
-                <p>
-                    Le présent site portfolio (« le Site ») est édité à titre personnel et non commercial par :<br>
-                    <strong>Hoarau Maïlys</strong>, étudiante en informatique.<br>
-                    Contact : via le <a href="./contact.html">formulaire de contact</a> du Site ou le profil
-                    <a href="https://www.linkedin.com/in/mailys-hoarau-4b349a359" target="_blank" rel="noopener">LinkedIn</a> associé.
-                </p>
-                <p>
-                    Ce site étant un projet personnel/étudiant à but non lucratif, il n'est pas soumis à
-                    immatriculation au Registre du Commerce et des Sociétés (RCS) ni à l'obligation de mentionner
-                    un numéro SIRET.
-                </p>
-            </section>
+            <!-- Grille de catégories de compétences -->
+            <div class="competence-container">
 
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">2. Hébergement</h2>
-                <p>
-                    Le Site est hébergé par :<br>
-                    <strong>Netlify, Inc.</strong><br>
-                    44 Montgomery Street, Suite 300, San Francisco, California 94104, États-Unis<br>
-                    Site web : <a href="https://www.netlify.com" target="_blank" rel="noopener">www.netlify.com</a>
-                </p>
-            </section>
+                <!-- Catégorie : langages de programmation maîtrisés -->
+                <div class="competence-item">
+                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Langages de programmation</h2>
+                    <ul class="text-sm sm:text-base">
+                        <li>- HTML</li>
+                        <li>- CSS</li>
+                        <li>- JavaScript</li>
+                        <li>- Python</li>
+                        <li>- SQL</li>
+                    </ul>
+                </div>
 
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">3. Directeur de la publication</h2>
-                <p>La direction de la publication est assurée par Hoarau Maïlys, éditrice du Site.</p>
-            </section>
+                <!-- Catégorie : logiciels et outils de développement -->
+                <div class="competence-item">
+                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Outils de développement</h2>
+                    <ul class="text-sm sm:text-base">
+                        <li>- Git</li>
+                        <li>- Visual Studio Code</li>
+                        <li>- Docker</li>
+                        <li>- WordPress</li>
+                    </ul>
+                </div>
 
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">4. Propriété intellectuelle</h2>
-                <p>
-                    L'ensemble des contenus présents sur le Site (textes, mises en page, code source, identité
-                    visuelle) est la propriété de Hoarau Maïlys, sauf mention contraire. Toute reproduction,
-                    représentation, modification ou exploitation, totale ou partielle, sans autorisation préalable
-                    est interdite.
-                </p>
-                <p>
-                    Certains éléments d'interface (composants, icônes) proviennent de bibliothèques et ressources
-                    libres tierces (par exemple Uiverse.io, Google Fonts, Tailwind CSS) et restent soumis à leurs
-                    propres licences respectives.
-                </p>
-            </section>
+                <!-- Catégorie : frameworks et bibliothèques front-end -->
+                <div class="competence-item">
+                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Frameworks et bibliothèques</h2>
+                    <ul class="text-sm sm:text-base">
+                        <li>- React</li>
+                        <li>- Tailwind CSS</li>
+                        <li>- Bootstrap</li>
+                    </ul>
+                </div>
 
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">5. Données personnelles</h2>
-                <p>
-                    Le formulaire de <a href="./contact.html">contact</a> collecte les données que vous saisissez
-                    volontairement (prénom, nom, email, téléphone facultatif, message) dans le seul but de vous
-                    répondre. Ces données ne sont ni cédées ni transmises à des tiers, ni utilisées à des fins
-                    commerciales ou publicitaires.
-                </p>
-                <p>
-                    Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi
-                    « Informatique et Libertés », vous disposez d'un droit d'accès, de rectification, de
-                    portabilité et d'effacement de vos données. Pour l'exercer, contactez l'éditrice du Site via
-                    les coordonnées indiquées à l'article 1.
-                </p>
-            </section>
-
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">6. Cookies et stockage local</h2>
-                <p>
-                    Le Site n'utilise pas de cookies de suivi ni d'outils d'analyse d'audience. Une seule
-                    information technique est enregistrée dans le stockage local (« localStorage ») de votre
-                    navigateur : votre préférence d'affichage clair/sombre. Cette donnée reste sur votre appareil,
-                    n'est jamais transmise à un serveur, et peut être effacée à tout moment via les paramètres de
-                    votre navigateur.
-                </p>
-            </section>
-
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">7. Liens hypertextes</h2>
-                <p>
-                    Le Site peut contenir des liens vers des sites tiers (GitHub, LinkedIn, Netlify, projets mis en
-                    ligne, etc.). L'éditrice du Site n'exerce aucun contrôle sur ces sites et décline toute
-                    responsabilité quant à leur contenu.
-                </p>
-            </section>
-
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">8. Limitation de responsabilité</h2>
-                <p>
-                    Ce site étant un projet à vocation pédagogique et de démonstration, l'éditrice s'efforce
-                    d'assurer l'exactitude des informations diffusées mais ne peut garantir l'absence d'erreurs ou
-                    d'interruptions de service.
-                </p>
-            </section>
-
-            <section>
-                <h2 class="font-serif text-lg sm:text-xl">9. Droit applicable</h2>
-                <p>Les présentes mentions légales sont soumises au droit français.</p>
-            </section>
+                <!-- Catégorie : logiciels de design graphique et UI -->
+                <div class="competence-item">
+                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Compétences en design</h2>
+                    <ul class="text-sm sm:text-base">
+                        <li>- Adobe Photoshop</li>
+                        <li>- Adobe Illustrator</li>
+                        <li>- Figma</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </main>
 
@@ -210,8 +179,11 @@
 
     <!-- ================================================
          PIED DE PAGE — commun à toutes les pages
+         Contient : icônes réseaux sociaux, mentions légales et contact
     ================================================ -->
     <footer>
+
+        <!-- Informations légales et coordonnées -->
         <div class="mention">
             <p class="font-sans text-xs md:text-sm"><a href="./Mentions.html">Mentions légales</a><br>© 2026 Hoarau Maïlys — Tous droits réservés.</p>
         </div>
@@ -241,7 +213,7 @@
         </div>
     </footer>
 
-    <script src="../script.js"></script>
+    <script src="src/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
