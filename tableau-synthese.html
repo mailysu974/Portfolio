@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de synthèse — Hoarau Maïlys</title>
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="src/detail.css">
+    <link rel="stylesheet" href="src/synthese.css">
+</head>
+<body class="light">
+    <header>
+        <!-- ================================================
+             MENU DESKTOP — barre horizontale visible à partir de md (768px)
+             Le hamburger + panneau coulissant restent réservés au mobile/tablette
+        ================================================ -->
+        <div class="desktop-nav hidden md:grid grid-cols-3 items-center pl-16 pr-2">
+            <a href="./index.html" class="flex items-center gap-3">
+                <img src="Resource/Avatar.jpg" alt="avatar" class="w-9 h-9 rounded-full object-cover border-2 border-white/30" />
+                <span class="font-serif text-white text-lg tracking-wide">Hoarau Maïlys</span>
+            </a>
+
+            <nav class="flex items-center gap-8 justify-self-center">
+                <a href="./index.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Accueil</a>
+                <a href="./competence.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Compétences</a>
+                <a href="./realisation.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Réalisation</a>
+                <a href="./projet-stage.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Projet/Stage</a>
+                <a href="./veille.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Veille</a>
+                <a href="./cv.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Cv</a>
+                <a href="./contact.html" class="relative text-white/85 hover:text-white text-sm font-sans font-medium tracking-wide transition-colors duration-200 after:content-[''] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-[#34c98a] after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+            </nav>
+
+        </div>
+
+        <button aria-label="toggle curtain navigation" class="nav-toggler md:hidden">
+        <span class="line l1"></span>
+        <span class="line l2"></span>
+        <span class="line l3"></span>
+        </button>
+
+        <aside>
+            <nav class="nav">
+                <img class="avatar" src="Resource/Avatar.jpg" alt="avatar">
+                <p class="nav-username font-serif text-lg md:text-xl">Hoarau Maïlys</p>
+                <p class="nav-role font-sans text-xs md:text-sm">Étudiante en informatique</p>
+                <div class="navigation">
+                    <h3 class="nav-title font-sans text-[10px] md:text-xs">Navigation</h3>
+                    <a href="./index.html" class="font-sans text-sm md:text-base">Accueil</a>
+                    <a href="./competence.html" class="font-sans text-sm md:text-base">Compétences</a>
+                    <a href="./realisation.html" class="font-sans text-sm md:text-base">Réalisation</a>
+                    <a href="./projet-stage.html" class="font-sans text-sm md:text-base">Projet/Stage</a>
+                    <a href="./veille.html" class="font-sans text-sm md:text-base">Veille</a>
+                        <a href="./cv.html" class="font-sans text-sm md:text-base">Cv</a>
+                    <a href="./contact.html" class="font-sans text-sm md:text-base">Contact</a>
+                    <!-- From Uiverse.io by Javierrocadev --> 
+                    <button class="group hover:bg-sky-600 relative bg-sky-700 rounded text-neutral-50 duration-500 font-bold flex justify-start gap-2 items-center p-2 pr-6">
+                        <a href="https://www.linkedin.com/in/mailys-hoarau-4b349a359"><svg
+                            class="w-10 h-8 fill-neutral-50"
+                            height="100"
+                            preserveAspectRatio="xMidYMid meet"
+                            viewBox="0 0 100 100"
+                            width="100"
+                            x="0"
+                            xmlns="http://www.w3.org/2000/svg"
+                            y="0"
+                        >
+                            <path
+                            d="M92.86,0H7.12A7.17,7.17,0,0,0,0,7.21V92.79A7.17,7.17,0,0,0,7.12,100H92.86A7.19,7.19,0,0,0,100,92.79V7.21A7.19,7.19,0,0,0,92.86,0ZM30.22,85.71H15.4V38H30.25V85.71ZM22.81,31.47a8.59,8.59,0,1,1,8.6-8.59A8.6,8.6,0,0,1,22.81,31.47Zm63,54.24H71V62.5c0-5.54-.11-12.66-7.7-12.66s-8.91,6-8.91,12.26V85.71H39.53V38H53.75v6.52H54c2-3.75,6.83-7.7,14-7.7,15,0,17.79,9.89,17.79,22.74Z"
+                            ></path>
+                        </svg>
+                        <span class="border-l-2 px-1 text-sm md:text-base">Hoarau Maïlys</span>
+                        </a>
+                    </button>
+                    <!-- From Uiverse.io by Javierrocadev --> 
+                    <button
+                    class="group flex justify-center items-center gap-2 group-hover:before:duration-500 group-hover:after:duration-500 after:duration-500 hover:border-neutral-900 duration-500 hover:duration-500 underline underline-offset-2 hover:underline hover:underline-offset-4 origin-left hover:decoration-2 hover:text-neutral-300 relative bg-neutral-900 px-10 py-4 border text-left p-3 text-gray-50 text-base font-bold rounded-lg overflow-hidden after:absolute after:z-10 after:w-12 after:h-12 after:content[''] after:bg-sky-900 after:-left-8 after:top-8 after:rounded-full after:blur-lg hover:after:animate-pulse"
+                    >
+                    <a href="https://github.com/mailysu974">
+                    <svg
+                        class="w-6 h-6 fill-neutral-50"
+                        height="100"
+                        preserveAspectRatio="xMidYMid meet"
+                        viewBox="0 0 100 100"
+                        width="100"
+                        x="0"
+                        xmlns="http://www.w3.org/2000/svg"
+                        y="0"
+                    >
+                        <path
+                        class="svg-fill-primary"
+                        d="M50,1.23A50,50,0,0,0,34.2,98.68c2.5.46,3.41-1.09,3.41-2.41s0-4.33-.07-8.5c-13.91,3-16.84-6.71-16.84-6.71-2.28-5.77-5.55-7.31-5.55-7.31-4.54-3.1.34-3,.34-3,5,.35,7.66,5.15,7.66,5.15C27.61,83.5,34.85,81.3,37.7,80a10.72,10.72,0,0,1,3.17-6.69C29.77,72.07,18.1,67.78,18.1,48.62A19.34,19.34,0,0,1,23.25,35.2c-.52-1.26-2.23-6.34.49-13.23,0,0,4.19-1.34,13.75,5.13a47.18,47.18,0,0,1,25,0C72.07,20.63,76.26,22,76.26,22c2.72,6.89,1,12,.49,13.23a19.28,19.28,0,0,1,5.14,13.42c0,19.21-11.69,23.44-22.83,24.67,1.8,1.55,3.4,4.6,3.4,9.26,0,6.69-.06,12.08-.06,13.72,0,1.34.9,2.89,3.44,2.4A50,50,0,0,0,50,1.23Z"
+                        ></path>
+                    </svg>
+                    Github
+                    </a>
+                    </button>
+                </div>
+            </nav>
+        </aside>
+         <div class="spinner">
+            <div class="spinner1"></div>
+
+                <button class="darkmode" aria-label="toggle dark mode">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+                    </svg>
+                </button>
+        </div>
+    </header>
+    <main>
+        <div class="pd ts-page">
+            <a class="pd-back" href="./competence.html"><i class="bx bx-left-arrow-alt"></i>Retour aux compétences</a>
+
+            <section class="pd-hero no-media">
+                <div>
+                    <span class="pd-badge"><i class='bx bx-table'></i> Épreuve E5 · BTS SIO SLAM</span>
+                    <h1 class="font-serif">Tableau de <em>synthèse</em></h1>
+                    <p class="pd-subtitle font-sans">Le tableau de synthèse de mes réalisations professionnelles : chaque réalisation est reliée aux compétences du BTS SIO qu'elle met en œuvre. Cliquez sur un intitulé pour voir le détail du projet.</p>
+                    <div class="pd-stats">
+                        <div class="pd-stat"><strong>6</strong><span>réalisations</span></div>
+                        <div class="pd-stat"><strong>6</strong><span>blocs de compétences</span></div>
+                        <div class="pd-stat"><strong>22</strong><span>compétences</span></div>
+                        <div class="pd-stat"><strong>SLAM</strong><span>option</span></div>
+                    </div>
+                    <div class="pd-links">
+                        <a class="pd-btn primary" href="Resource/Tableau_de_synthese.pdf" download><i class="bx bx-download"></i>Télécharger le PDF</a>
+                        <a class="pd-btn" href="Resource/Tableau_de_synthese.pdf" target="_blank" rel="noopener"><i class="bx bx-show"></i>Ouvrir le PDF</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="pd-section ts-wrap">
+                <p class="ts-hint"><i class="bx bx-move-horizontal"></i> Faites défiler le tableau horizontalement sur petit écran.</p>
+                <div class="ts-scroll"><div class="ts-top">
+  <div class="ts-top-row"><strong>BTS SERVICES INFORMATIQUES AUX ORGANISATIONS</strong><strong>SESSION 2027</strong></div>
+  <div class="ts-top-title">Tableau de synthèse des réalisations professionnelles</div>
+  <div class="ts-top-grid">
+    <div><b>NOM et prénom :</b> Hoarau Maïlys</div><div><b>N° candidat :</b> </div>
+    <div><b>Centre de formation :</b> IRIS Mediaschool Nice</div><div><b>Option :</b> ☐ SISR &nbsp; ☒ SLAM</div>
+    <div class="ts-span"><b>Adresse URL du portfolio :</b> https://portfolio-mailys.netlify.app/</div>
+  </div>
+</div><table class="ts"><colgroup><col class="c-real"><col class="c-per"><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup>
+<thead>
+<tr><th class="ts-corner" rowspan="2"><span class="ts-corner-top">Compétences mises en œuvre</span><span class="ts-corner-bot">Réalisations professionnelles<br>(intitulé et liste des documents et productions associés)</span></th>
+<th class="ts-period" rowspan="2"><div>Période (sous la forme du JJ/MM/AA au JJ/MM/AA)</div></th><th class="ts-group" colspan="6">Gérer le patrimoine informatique</th><th class="ts-group" colspan="3">Répondre aux incidents et aux demandes d'assistance et d'évolution</th><th class="ts-group" colspan="3">Développer la présence en ligne de l'organisation</th><th class="ts-group" colspan="3">Travailler en mode projet</th><th class="ts-group" colspan="3">Mettre à disposition des utilisateurs un service informatique</th><th class="ts-group" colspan="4">Organiser son développement professionnel</th></tr>
+<tr><th class="ts-comp"><div>▸ Recenser et identifier les ressources numériques</div></th><th class="ts-comp"><div>▸ Exploiter des référentiels, normes et standards adoptés par le prestataire informatique</div></th><th class="ts-comp"><div>▸ Mettre en place et vérifier les niveaux d'habilitation associés à un service</div></th><th class="ts-comp"><div>▸ Vérifier les conditions de la continuité d'un service informatique</div></th><th class="ts-comp"><div>▸ Gérer des sauvegardes</div></th><th class="ts-comp"><div>▸ Vérifier le respect des règles d'utilisation des ressources numériques</div></th><th class="ts-comp"><div>▸ Collecter, suivre et orienter des demandes</div></th><th class="ts-comp"><div>▸ Traiter des demandes concernant les services réseau et système, applicatifs</div></th><th class="ts-comp"><div>▸ Traiter des demandes concernant les applications</div></th><th class="ts-comp"><div>▸ Participer à la valorisation de l'image de l'organisation sur les médias numériques en tenant compte du cadre juridique et des enjeux économiques</div></th><th class="ts-comp"><div>▸ Référencer les services en ligne de l'organisation et mesurer leur visibilité</div></th><th class="ts-comp"><div>▸ Participer à l'évolution d'un site Web exploitant les données de l'organisation</div></th><th class="ts-comp"><div>▸ Analyser les objectifs et les modalités d'organisation d'un projet</div></th><th class="ts-comp"><div>▸ Planifier les activités</div></th><th class="ts-comp"><div>▸ Évaluer les indicateurs de suivi d'un projet et analyser les écarts</div></th><th class="ts-comp"><div>▸ Réaliser les tests d'intégration et d'acceptation d'un service</div></th><th class="ts-comp"><div>▸ Déployer un service</div></th><th class="ts-comp"><div>▸ Accompagner les utilisateurs dans la mise en place d'un service</div></th><th class="ts-comp"><div>▸ Mettre en place son environnement d'apprentissage personnel</div></th><th class="ts-comp"><div>▸ Mettre en œuvre des outils et stratégies de veille informationnelle</div></th><th class="ts-comp"><div>▸ Gérer son identité professionnelle</div></th><th class="ts-comp"><div>▸ Développer son projet professionnel</div></th></tr></thead>
+<tbody>
+<tr class="ts-sec"><td colspan="24">Réalisation en cours de formation</td></tr>
+<tr><td class="ts-real"><strong>Déploiement d'un agent GLPI sur un environnement virtualisé</strong><br><b>Contexte :</b> Dans le cadre du suivi du parc informatique de l'organisation, la traçabilité et l'inventaire des équipements devaient être automatisés.<br><b>Besoin :</b> Superviser et inventorier les postes du parc informatique au sein d'un environnement virtualisé.<br><b>Outil :</b> Agent GLPI, VirtualBox.</td><td class="ts-per">21/09/25 au 23/09/25</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td></tr><tr><td class="ts-real"><strong><a href="./projet-nvb.html">Réalisation d'un CRM pour le club Nice Volley Ball (projet d'équipe)</a></strong><br><b>Contexte :</b> Le club vend ses places sur Weezevent et communique avec ses supporters par emailing sur Brevo, sans vue d'ensemble de son public.<br><b>Besoin :</b> Modéliser la base de données du CRM (MCD / MLD) : contacts, segments, consentements, événements et billets ; appui aux équipes back-end et front-end.<br><b>Outil :</b> Méthode Merise (MCD / MLD), PostgreSQL, PHP Slim 4, Docker.</td><td class="ts-per">15/06/26 au 11/09/26</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td></tr><tr><td class="ts-real"><strong><a href="./Veille.html">Développement d'une application de veille automatisée (Streamlit)</a></strong><br><b>Contexte :</b> Mise en place d'un outil de veille informationnelle sur l'intelligence artificielle appliquée à la musique.<br><b>Besoin :</b> Automatiser la recherche, la synthèse et l'export d'informations issues de sources diverses.<br><b>Outil :</b> Python, Streamlit, sources de veille (API / flux / scraping).</td><td class="ts-per">30/04/25 au 23/05/26</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td></tr><tr><td class="ts-real"><strong><a href="./projet-portfolio.html">Création du portfolio</a></strong><br><b>Contexte :</b> Un portfolio personnel devait être créé pour présenter mes projets et mes compétences.<br><b>Besoin :</b> Concevoir et intégrer une identité visuelle cohérente et maintenable pour le portfolio.<br><b>Outil :</b> HTML, CSS, JavaScript, Tailwind CSS, Netlify.</td><td class="ts-per">14/01/26 au 18/12/26</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td></tr><tr><td class="ts-real"><strong><a href="./projet-backstage.html">Backstage — application de préparation d'un événement solidaire (projet individuel)</a></strong><br><b>Contexte :</b> Semaine intensive Projets Web : une association fictive doit coordonner un événement (activités, bénévoles, matériel, incidents).<br><b>Besoin :</b> Planifier les activités, affecter les bénévoles sans conflit d'horaires, suivre le matériel prêté, publier le programme ; comptes et rôles, recette et rapport d'incident.<br><b>Outil :</b> PHP 8 / Slim 4, MySQL (vues, trigger, procédure stockée), API JSON.</td><td class="ts-per">23/11/26 au 27/11/26</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td></tr>
+<tr class="ts-sec"><td colspan="24">Réalisations en milieu professionnel en cours de première année</td></tr>
+<tr><td class="ts-real"><strong>Refonte de l'intégration des styles d'une application Next.js</strong><br><b>Contexte :</b> Une application développée avec Next.js nécessitait une refonte de son intégration graphique.<br><b>Besoin :</b> Améliorer la cohérence visuelle et la maintenabilité des styles de l'application.<br><b>Outil :</b> Next.js, framework / outils CSS de mise en forme.</td><td class="ts-per">03/08/26 au 10/08/26</td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x">X</td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td><td class="ts-x"></td></tr>
+<tr class="ts-sec"><td colspan="24">Réalisations en milieu professionnel en cours de seconde année</td></tr>
+<tr class="ts-empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+            </section>
+        </div>
+    </main>
+    <button class="scroll-to-top" aria-label="scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" />
+        </svg>
+    </button>
+     <footer>
+
+        <!-- Informations légales et coordonnées -->
+        <div class="mention">
+            <p class="font-sans text-xs md:text-sm"><a href="./Mentions.html">Mentions légales</a><br>© 2026 Hoarau Maïlys — Tous droits réservés.</p>
+        </div>
+        <div class="logos hidden md:flex">
+            <div class="card">
+                <ul>
+                    <li class="iso-pro">
+                        <a href="https://www.linkedin.com/in/mailys-hoarau-4b349a359" aria-label="LinkedIn" target="_blank" rel="noopener">
+                            <div class="svg">
+                                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M92.86,0H7.12A7.17,7.17,0,0,0,0,7.21V92.79A7.17,7.17,0,0,0,7.12,100H92.86A7.19,7.19,0,0,0,100,92.79V7.21A7.19,7.19,0,0,0,92.86,0ZM30.22,85.71H15.4V38H30.25V85.71ZM22.81,31.47a8.59,8.59,0,1,1,8.6-8.59A8.6,8.6,0,0,1,22.81,31.47Zm63,54.24H71V62.5c0-5.54-.11-12.66-7.7-12.66s-8.91,6-8.91,12.26V85.71H39.53V38H53.75v6.52H54c2-3.75,6.83-7.7,14-7.7,15,0,17.79,9.89,17.79,22.74Z"/></svg>
+                            </div>
+                            <span class="text">LinkedIn</span>
+                            <span></span><span></span><span></span>
+                        </a>
+                    </li>
+                    <li class="iso-pro">
+                        <a href="https://github.com/mailysu974" aria-label="GitHub" target="_blank" rel="noopener">
+                            <div class="svg">
+                                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50,1.23A50,50,0,0,0,34.2,98.68c2.5.46,3.41-1.09,3.41-2.41s0-4.33-.07-8.5c-13.91,3-16.84-6.71-16.84-6.71-2.28-5.77-5.55-7.31-5.55-7.31-4.54-3.1.34-3,.34-3,5,.35,7.66,5.15,7.66,5.15C27.61,83.5,34.85,81.3,37.7,80a10.72,10.72,0,0,1,3.17-6.69C29.77,72.07,18.1,67.78,18.1,48.62A19.34,19.34,0,0,1,23.25,35.2c-.52-1.26-2.23-6.34.49-13.23,0,0,4.19-1.34,13.75,5.13a47.18,47.18,0,0,1,25,0C72.07,20.63,76.26,22,76.26,22c2.72,6.89,1,12,.49,13.23a19.28,19.28,0,0,1,5.14,13.42c0,19.21-11.69,23.44-22.83,24.67,1.8,1.55,3.4,4.6,3.4,9.26,0,6.69-.06,12.08-.06,13.72,0,1.34.9,2.89,3.44,2.4A50,50,0,0,0,50,1.23Z"/></svg>
+                            </div>
+                            <span class="text">GitHub</span>
+                            <span></span><span></span><span></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="src/detail.js"></script>
+    <script src="src/script.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+              sans: ['"DM Sans"', 'Lato', 'Helvetica', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+</body>
+</html>

@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body class="light">
     <header>
@@ -116,94 +117,130 @@
         </div>
 
         <div class="realisation-body">
-            <div class="tabs">
+            <!-- Filtres -->
+            <div class="tabs" role="group" aria-label="Filtrer les projets">
                 <button class="tab-btn active text-sm sm:text-base" data-filter="all">Tous</button>
                 <button class="tab-btn text-sm sm:text-base" data-filter="pro">Professionnels</button>
+                <button class="tab-btn text-sm sm:text-base" data-filter="ecole">Scolaires</button>
                 <button class="tab-btn text-sm sm:text-base" data-filter="perso">Personnels</button>
             </div>
-            <div class="cards-grid">
-                <div class="project-card" data-type="perso">
-                    <div class="card-banner perso"></div>
-                    <div class="card-body">
-                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
-                        <h2 class="card-title font-serif text-lg sm:text-xl">Portfolio</h2>
-                        <p class="card-desc font-sans text-sm sm:text-base">Création de ce portfolio en HTML, CSS et JavaScript pour présenter mes compétences, réalisations et mon parcours.</p>
-                        <div class="card-tags"><span class="tag text-xs sm:text-sm">HTML</span><span class="tag text-xs sm:text-sm">CSS</span><span class="tag text-xs sm:text-sm">JavaScript</span></div>
-                    </div>
-                    <div class="card-btn">
-                        <div class="card-footer">
-                            <a href="https://portfolio-mailys.netlify.app/" class="card-link perso text-sm sm:text-base">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                                Voir le projet
-                            </a>
-                        </div>
-                        <div class="card-code">
-                            <a href="https://github.com/mailysu974" class="card-link perso text-sm sm:text-base" target="_blank">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
-                                Code source
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!--
-                <div class="project-card" data-type="perso">
-                    <div class="card-banner perso"></div>
-                    <div class="card-body">
-                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
-                        <h2 class="card-title">Projet Personnel</h2>
-                        <p class="card-desc">Description de votre projet personnel — ajoutez ici les détails, les technologies utilisées et les objectifs atteints.</p>
-                        <div class="card-tags"><span class="tag">Python</span><span class="tag">SQL</span></div>
-                    </div>
-                    <div class="card-footer">
-                        <a href="#" class="card-link perso">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                            Voir le projet
-                        </a>
-                    </div>
-                </div>
-                -->
-                <div class="project-card" data-type="perso">
-                    <div class="card-banner perso"></div>
-                    <div class="card-body">
-                        <span class="card-type perso"><span class="card-type-dot"></span>Projet personnel</span>
-                        <h2 class="card-title font-serif text-lg sm:text-xl">Site vitrine pour un restaurant</h2>
-                        <p class="card-desc font-sans text-sm sm:text-base">Développement d'un site web responsive pour un restaurant local, mettant en avant ses plats et services.</p>
-                        <div class="card-tags"><span class="tag text-xs sm:text-sm">HTML</span><span class="tag text-xs sm:text-sm">CSS</span></div>
-                    </div>
-                    <div class="card-btn">
-                        <div class="card-footer">
-                            <a href="https://tpmailys.netlify.app/" class="card-link perso text-sm sm:text-base">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                                Voir le projet
-                            </a>
-                        </div>
-                        <div class="card-code">
-                            <a href="https://github.com/mailysu974/Site_Vitrine_Restaurant" class="card-link perso text-sm sm:text-base" target="_blank">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
-                                Code source
-                            </a>
-                        </div>
-                    </div>
+
+            <!-- ── Projet de stage professionnel (carte mise en avant) ── -->
+            <div class="stage-section" data-type="pro">
+                <div class="stage-section__header">
+                    <span class="stage-section__label"><i class='bx bx-briefcase-alt-2'></i> Stage Professionnel</span>
+                    <div class="stage-section__line"></div>
                 </div>
 
-                <!-- Projet professionnel : stage chez Mael Corp -->
-                <div class="project-card" data-type="pro">
-                    <div class="card-banner"></div>
-                    <div class="card-body">
-                        <span class="card-type"><span class="card-type-dot"></span>Stage professionnel</span>
-                        <h2 class="card-title font-serif text-lg sm:text-xl">Interface de facturation — Mael Corp</h2>
-                        <p class="card-desc font-sans text-sm sm:text-base">Développement d'une interface de facturation en Next.js / TypeScript lors de mon stage chez Mael Corp, à Nice.</p>
-                        <div class="card-tags"><span class="tag text-xs sm:text-sm">Next.js</span><span class="tag text-xs sm:text-sm">TypeScript</span><span class="tag text-xs sm:text-sm">Supabase</span></div>
-                    </div>
-                    <div class="card-btn">
-                        <div class="card-footer">
-                            <a href="./projet-stage.html" class="card-link text-sm sm:text-base">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/></svg>
-                                Voir le détail du stage
-                            </a>
+                <a href="./projet-stage.html" class="stage-card" aria-label="Voir le détail du stage chez Mael Corp">
+                    <div class="stage-card__img">
+                        <!-- Pour mettre une capture : remplacer ce bloc par <img src="Resource/mael-corp.png" alt="..."> -->
+                        <div class="stage-card__cover" aria-hidden="true">
+                            <i class='bx bx-receipt'></i>
+                            <span>Mael Corp</span>
                         </div>
                     </div>
-                </div>
+                    <div class="stage-card__body">
+                        <div class="stage-card__badges">
+                            <span class="stage-card__badge stage-card__badge--stage"><i class='bx bx-briefcase-alt'></i> Stage · Mael Corp</span>
+                            <span class="stage-card__badge stage-card__badge--year">BTS SIO · 2e année</span>
+                        </div>
+                        <h2 class="stage-card__title font-serif">Interface de facturation</h2>
+                        <p class="stage-card__company">Mael Corp — Nice · Service développement</p>
+                        <p class="stage-card__desc font-sans">
+                            Création des pages permettant de voir, créer et suivre les factures dans une application
+                            Next.js / TypeScript existante, participation aux réunions clients et préparation des tables
+                            Supabase du futur système de mailing automatique.
+                        </p>
+                        <ul class="stage-card__tech">
+                            <li>Next.js</li>
+                            <li>TypeScript</li>
+                            <li>Supabase</li>
+                            <li>SQL</li>
+                            <li>Docker</li>
+                            <li>GitLab CI/CD</li>
+                        </ul>
+                        <span class="stage-card__cta">Voir le détail du stage <i class='bx bx-right-arrow-alt'></i></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- ── Projets ── -->
+            <div class="stage-section__header projects-header">
+                <span class="stage-section__label projects-label"><i class='bx bx-code-alt'></i> Projets</span>
+                <div class="stage-section__line projects-line"></div>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card" data-type="ecole">
+                    <a href="./projet-nvb.html" class="project-card-img" aria-label="Voir le projet NVB CRM">
+                        <img src="Resource/projets/nvb-crm.jpg" alt="Tableau de bord du CRM Nice Volley Ball" loading="lazy">
+                        <div class="project-card-overlay"><span>Voir le projet</span></div>
+                    </a>
+                    <div class="project-card-body">
+                        <span class="project-type">Projet scolaire · En équipe</span>
+                        <ul class="tech-tags"><li>PHP</li><li>Slim 4</li><li>PostgreSQL</li><li>Docker</li><li>Tailwind</li><li>API Brevo / Weezevent</li></ul>
+                        <h3 class="font-serif">NVB CRM — Nice Volley Ball</h3>
+                        <p class="font-sans">CRM web pour le club Nice Volley Ball : gestion des contacts et des segments, tableau de bord et statistiques d'affluence, synchronisation des billets Weezevent et des listes d'emailing Brevo.</p>
+                        <div class="project-actions">
+                            <a href="./projet-nvb.html" class="project-cta">Voir le projet <i class='bx bx-right-arrow-alt'></i></a>
+                            <a href="https://github.com/HaGotHem/CRM-Club-Volley" target="_blank" rel="noopener" class="project-code" aria-label="Code source du CRM NVB"><i class='bx bxl-github'></i> Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="ecole">
+                    <a href="./projet-backstage.html" class="project-card-img" aria-label="Voir le projet Backstage">
+                        <img src="Resource/projets/backstage.jpg" alt="Tableau de bord de l'application Backstage" loading="lazy">
+                        <div class="project-card-overlay"><span>Voir le projet</span></div>
+                    </a>
+                    <div class="project-card-body">
+                        <span class="project-type">Projet scolaire · Individuel</span>
+                        <ul class="tech-tags"><li>PHP 8</li><li>Slim 4</li><li>MySQL</li><li>Medoo / PDO</li><li>API JSON</li></ul>
+                        <h3 class="font-serif">Backstage — Actions solidaires</h3>
+                        <p class="font-sans">Application PHP pour préparer un événement solidaire : planning des activités, affectation des bénévoles sans conflit d'horaires, suivi du matériel prêté et des incidents, puis publication du programme. Trigger, procédure stockée et vues SQL.</p>
+                        <div class="project-actions">
+                            <a href="./projet-backstage.html" class="project-cta">Voir le projet <i class='bx bx-right-arrow-alt'></i></a>
+                            <a href="https://github.com/mailysu974/Backstage" target="_blank" rel="noopener" class="project-code" aria-label="Code source de Backstage"><i class='bx bxl-github'></i> Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="perso">
+                    <a href="./projet-portfolio.html" class="project-card-img" aria-label="Voir le projet Portfolio">
+                        <img src="Resource/projets/portfolio.jpg" alt="Page d'accueil du portfolio" loading="lazy">
+                        <div class="project-card-overlay"><span>Voir le projet</span></div>
+                    </a>
+                    <div class="project-card-body">
+                        <span class="project-type perso">Projet personnel</span>
+                        <ul class="tech-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Tailwind</li></ul>
+                        <h3 class="font-serif">Portfolio</h3>
+                        <p class="font-sans">Création de ce portfolio en HTML, CSS et JavaScript pour présenter mes compétences, mes réalisations et mon parcours.</p>
+                        <div class="project-actions">
+                            <a href="./projet-portfolio.html" class="project-cta">Voir le projet <i class='bx bx-right-arrow-alt'></i></a>
+                            <a href="https://github.com/mailysu974" target="_blank" rel="noopener" class="project-code" aria-label="Code source du portfolio"><i class='bx bxl-github'></i> Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-type="perso">
+                    <a href="./projet-restaurant.html" class="project-card-img" aria-label="Voir le site vitrine du restaurant">
+                        <img src="Resource/projets/restaurant.jpg" alt="Page d'accueil du site vitrine du restaurant" loading="lazy">
+                        <div class="project-card-overlay"><span>Voir le projet</span></div>
+                    </a>
+                    <div class="project-card-body">
+                        <span class="project-type perso">Projet personnel</span>
+                        <ul class="tech-tags"><li>HTML</li><li>CSS</li></ul>
+                        <h3 class="font-serif">Site vitrine pour un restaurant</h3>
+                        <p class="font-sans">Développement d'un site web responsive pour un restaurant local, mettant en avant ses plats et ses services.</p>
+                        <div class="project-actions">
+                            <a href="./projet-restaurant.html" class="project-cta">Voir le projet <i class='bx bx-right-arrow-alt'></i></a>
+                            <a href="https://github.com/mailysu974/Site_Vitrine_Restaurant" target="_blank" rel="noopener" class="project-code" aria-label="Code source du site vitrine"><i class='bx bxl-github'></i> Code</a>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </main>

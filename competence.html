@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Compétences — Hoarau Maïlys</title>
     <!-- Feuille de styles principale du portfolio -->
     <link rel="stylesheet" href="src/style.css">
     <!-- Polices Google Fonts : DM Serif Display + DM Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="src/detail.css">
 </head>
 
 <!-- Classe "light" appliquée par défaut ; le JS bascule en "dark" via le bouton darkmode -->
@@ -119,56 +121,99 @@
          CONTENU PRINCIPAL — propre à la page Compétences
     ================================================ -->
     <main>
-        <!-- Section listant les compétences techniques et créatives -->
-        <div class="competence">
-            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl">Compétences</h1>
-
-            <!-- Grille de catégories de compétences -->
-            <div class="competence-container">
-
-                <!-- Catégorie : langages de programmation maîtrisés -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Langages de programmation</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- HTML</li>
-                        <li>- CSS</li>
-                        <li>- JavaScript</li>
-                        <li>- Python</li>
-                        <li>- SQL</li>
-                    </ul>
+        <div class="pd sk-page">
+            <section class="pd-hero no-media sk-hero sk-hero-color">
+                <div>
+                    <span class="pd-badge"><i class='bx bx-bulb'></i> Compétences</span>
+                    <h1 class="font-serif">Ce que je sais <em>faire</em></h1>
+                    <p class="pd-subtitle font-sans">Les technologies que j’utilise et les compétences du BTS SIO SLAM que j’ai mises en pratique en cours, en projet et en stage.</p>
+                    <div class="pd-stats">
+                        <div class="pd-stat"><strong>27</strong><span>technologies</span></div>
+                        <div class="pd-stat"><strong>13</strong><span>acquises en projet</span></div>
+                        <div class="pd-stat"><strong>8</strong><span>compétences BTS</span></div>
+                        <div class="pd-stat"><strong>5</strong><span>projets et stage</span></div>
+                    </div>
+                    <div class="pd-links"><a class="pd-btn primary" href="./tableau-synthese.html"><i class="bx bx-table"></i>Tableau de synthèse E5</a></div>
                 </div>
+            </section>
 
-                <!-- Catégorie : logiciels et outils de développement -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Outils de développement</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- Git</li>
-                        <li>- Visual Studio Code</li>
-                        <li>- Docker</li>
-                        <li>- WordPress</li>
-                    </ul>
+            <section class="sk-block">
+                <div class="sk-block-head">
+                    <h2 class="font-serif">Compétences techniques</h2>
+                    <p class="sk-legend"><span class="sk-dot"></span>acquise en projet — cliquer pour voir le projet</p>
                 </div>
+                <div class="sk-grid">
+                    <article class="sk-cat sk-blue">
+                        <div class="sk-cat-head"><i class="bx bx-code-alt"></i><h3 class="font-serif">Langages</h3><span class="sk-count">7</span></div>
+                        <ul class="sk-tiles"><li class="sk-tile"><div><img src="Resource/logos/html5.svg" alt="" loading="lazy"><span class="sk-tile-name">HTML</span></div></li><li class="sk-tile"><div><img src="Resource/logos/css3.svg" alt="" loading="lazy"><span class="sk-tile-name">CSS</span></div></li><li class="sk-tile"><div><img src="Resource/logos/javascript.svg" alt="" loading="lazy"><span class="sk-tile-name">JavaScript</span></div></li><li class="sk-tile"><div><img src="Resource/logos/python.svg" alt="" loading="lazy"><span class="sk-tile-name">Python</span></div></li><li class="sk-tile"><div><img src="Resource/logos/mysql.svg" alt="" loading="lazy"><span class="sk-tile-name">SQL</span></div></li><li class="sk-tile is-project"><a href="./projet-backstage.html" title="Acquis en projet : Backstage · NVB CRM"><img src="Resource/logos/php.svg" alt="" loading="lazy"><span class="sk-tile-name">PHP</span><span class="sk-tile-src">Backstage · NVB CRM</span></a></li><li class="sk-tile is-project"><a href="./projet-stage.html" title="Acquis en projet : Stage"><img src="Resource/logos/typescript.svg" alt="" loading="lazy"><span class="sk-tile-name">TypeScript</span><span class="sk-tile-src">Stage</span></a></li></ul>
+                    </article>
+                    <article class="sk-cat sk-green">
+                        <div class="sk-cat-head"><i class="bx bx-layer"></i><h3 class="font-serif">Frameworks & bibliothèques</h3><span class="sk-count">6</span></div>
+                        <ul class="sk-tiles"><li class="sk-tile"><div><img src="Resource/logos/react.svg" alt="" loading="lazy"><span class="sk-tile-name">React</span></div></li><li class="sk-tile"><div><img src="Resource/logos/tailwindcss.svg" alt="" loading="lazy"><span class="sk-tile-name">Tailwind CSS</span></div></li><li class="sk-tile"><div><img src="Resource/logos/bootstrap.svg" alt="" loading="lazy"><span class="sk-tile-name">Bootstrap</span></div></li><li class="sk-tile is-project"><a href="./projet-backstage.html" title="Acquis en projet : Backstage · NVB CRM"><i class="bx bx-cube"></i><span class="sk-tile-name">Slim 4</span><span class="sk-tile-src">Backstage · NVB CRM</span></a></li><li class="sk-tile is-project"><a href="./projet-stage.html" title="Acquis en projet : Stage"><img src="Resource/logos/nextjs.svg" alt="" loading="lazy"><span class="sk-tile-name">Next.js</span><span class="sk-tile-src">Stage</span></a></li><li class="sk-tile is-project"><a href="./projet-nvb.html" title="Acquis en projet : NVB CRM"><i class="bx bx-leaf"></i><span class="sk-tile-name">Twig</span><span class="sk-tile-src">NVB CRM</span></a></li></ul>
+                    </article>
+                    <article class="sk-cat sk-blue">
+                        <div class="sk-cat-head"><i class="bx bx-data"></i><h3 class="font-serif">Bases de données</h3><span class="sk-count">5</span></div>
+                        <ul class="sk-tiles"><li class="sk-tile is-project"><a href="./projet-nvb.html" title="Acquis en projet : NVB CRM · Backstage"><i class="bx bx-sitemap"></i><span class="sk-tile-name">Merise — MCD / MLD</span><span class="sk-tile-src">NVB CRM · Backstage</span></a></li><li class="sk-tile is-project"><a href="./projet-backstage.html" title="Acquis en projet : Backstage"><img src="Resource/logos/mysql.svg" alt="" loading="lazy"><span class="sk-tile-name">MySQL / MariaDB</span><span class="sk-tile-src">Backstage</span></a></li><li class="sk-tile is-project"><a href="./projet-nvb.html" title="Acquis en projet : NVB CRM"><img src="Resource/logos/postgresql.svg" alt="" loading="lazy"><span class="sk-tile-name">PostgreSQL</span><span class="sk-tile-src">NVB CRM</span></a></li><li class="sk-tile is-project"><a href="./projet-stage.html" title="Acquis en projet : Stage"><img src="Resource/logos/supabase.svg" alt="" loading="lazy"><span class="sk-tile-name">Supabase</span><span class="sk-tile-src">Stage</span></a></li><li class="sk-tile is-project"><a href="./projet-backstage.html" title="Acquis en projet : Backstage"><i class="bx bx-cog"></i><span class="sk-tile-name">Vues, triggers, procédures</span><span class="sk-tile-src">Backstage</span></a></li></ul>
+                    </article>
+                    <article class="sk-cat sk-green">
+                        <div class="sk-cat-head"><i class="bx bx-wrench"></i><h3 class="font-serif">Outils</h3><span class="sk-count">6</span></div>
+                        <ul class="sk-tiles"><li class="sk-tile"><div><img src="Resource/logos/git.svg" alt="" loading="lazy"><span class="sk-tile-name">Git</span></div></li><li class="sk-tile"><div><img src="Resource/logos/vscode.svg" alt="" loading="lazy"><span class="sk-tile-name">Visual Studio Code</span></div></li><li class="sk-tile is-project"><a href="./projet-nvb.html" title="Acquis en projet : NVB CRM · Stage"><img src="Resource/logos/docker.svg" alt="" loading="lazy"><span class="sk-tile-name">Docker</span><span class="sk-tile-src">NVB CRM · Stage</span></a></li><li class="sk-tile"><div><img src="Resource/logos/wordpress.svg" alt="" loading="lazy"><span class="sk-tile-name">WordPress</span></div></li><li class="sk-tile is-project"><a href="./projet-stage.html" title="Acquis en projet : Stage · NVB CRM"><img src="Resource/logos/github.svg" alt="" loading="lazy"><span class="sk-tile-name">GitHub / GitLab CI/CD</span><span class="sk-tile-src">Stage · NVB CRM</span></a></li><li class="sk-tile is-project"><a href="./projet-nvb.html" title="Acquis en projet : NVB CRM"><img src="Resource/logos/sonarqube.svg" alt="" loading="lazy"><span class="sk-tile-name">SonarQube</span><span class="sk-tile-src">NVB CRM</span></a></li></ul>
+                    </article>
+                    <article class="sk-cat sk-blue">
+                        <div class="sk-cat-head"><i class="bx bx-palette"></i><h3 class="font-serif">Design</h3><span class="sk-count">3</span></div>
+                        <ul class="sk-tiles"><li class="sk-tile"><div><img src="Resource/logos/figma.svg" alt="" loading="lazy"><span class="sk-tile-name">Figma</span></div></li><li class="sk-tile"><div><img src="Resource/logos/photoshop.svg" alt="" loading="lazy"><span class="sk-tile-name">Adobe Photoshop</span></div></li><li class="sk-tile"><div><img src="Resource/logos/illustrator.svg" alt="" loading="lazy"><span class="sk-tile-name">Adobe Illustrator</span></div></li></ul>
+                    </article>
+                </div>
+            </section>
 
-                <!-- Catégorie : frameworks et bibliothèques front-end -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Frameworks et bibliothèques</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- React</li>
-                        <li>- Tailwind CSS</li>
-                        <li>- Bootstrap</li>
-                    </ul>
+            <section class="sk-block">
+                <div class="sk-block-head">
+                    <h2 class="font-serif">Compétences BTS SIO</h2>
+                    <p class="sk-legend">Bloc 1 et bloc 2 SLAM — avec les projets qui les prouvent</p>
                 </div>
-
-                <!-- Catégorie : logiciels de design graphique et UI -->
-                <div class="competence-item">
-                    <h2 class="font-serif text-lg sm:text-xl md:text-2xl">Compétences en design</h2>
-                    <ul class="text-sm sm:text-base">
-                        <li>- Adobe Photoshop</li>
-                        <li>- Adobe Illustrator</li>
-                        <li>- Figma</li>
-                    </ul>
-                </div>
-            </div>
+                <ol class="sk-list">
+                    <li class="sk-row sk-blue">
+                        <span class="sk-row-num">01</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Concevoir et développer une solution applicative</h3><p>Applications web PHP / Slim 4, interface Next.js, sites HTML / CSS / JavaScript.</p></div>
+                        <div class="sk-row-links"><a href="./projet-stage.html">Stage</a><a href="./projet-nvb.html">NVB CRM</a><a href="./projet-backstage.html">Backstage</a><a href="./projet-portfolio.html">Portfolio</a><a href="./projet-restaurant.html">Restaurant</a></div>
+                    </li>
+                    <li class="sk-row sk-green">
+                        <span class="sk-row-num">02</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Gérer les données</h3><p>Conception MCD / MLD, bases MySQL, PostgreSQL et Supabase, objets SQL avancés.</p></div>
+                        <div class="sk-row-links"><a href="./projet-nvb.html">NVB CRM</a><a href="./projet-backstage.html">Backstage</a><a href="./projet-stage.html">Stage</a></div>
+                    </li>
+                    <li class="sk-row sk-blue">
+                        <span class="sk-row-num">03</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Assurer la maintenance corrective ou évolutive</h3><p>Évolution d’une règle métier, ajout d’extensions, travail sur une application existante.</p></div>
+                        <div class="sk-row-links"><a href="./projet-backstage.html">Backstage</a><a href="./projet-stage.html">Stage</a></div>
+                    </li>
+                    <li class="sk-row sk-green">
+                        <span class="sk-row-num">04</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Répondre aux incidents et aux demandes</h3><p>Rapport d’investigation d’incident, recueil des besoins clients.</p></div>
+                        <div class="sk-row-links"><a href="./projet-backstage.html">Backstage</a><a href="./projet-stage.html">Stage</a></div>
+                    </li>
+                    <li class="sk-row sk-blue">
+                        <span class="sk-row-num">05</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Travailler en mode projet</h3><p>Travail en équipe, backlog, cahier des charges, recette, Git.</p></div>
+                        <div class="sk-row-links"><a href="./projet-nvb.html">NVB CRM</a><a href="./projet-stage.html">Stage</a><a href="./projet-backstage.html">Backstage</a></div>
+                    </li>
+                    <li class="sk-row sk-green">
+                        <span class="sk-row-num">06</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Mettre à disposition un service informatique</h3><p>Environnement Docker, sauvegardes, intégration continue.</p></div>
+                        <div class="sk-row-links"><a href="./projet-nvb.html">NVB CRM</a><a href="./projet-stage.html">Stage</a></div>
+                    </li>
+                    <li class="sk-row sk-blue">
+                        <span class="sk-row-num">07</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Développer la présence en ligne</h3><p>Sites publiés sur Netlify : portfolio et site vitrine.</p></div>
+                        <div class="sk-row-links"><a href="./projet-portfolio.html">Portfolio</a><a href="./projet-restaurant.html">Restaurant</a></div>
+                    </li>
+                    <li class="sk-row sk-green">
+                        <span class="sk-row-num">08</span>
+                        <div class="sk-row-text"><h3 class="font-serif">Organiser son développement professionnel</h3><p>Veille technologique et mise en valeur de mon parcours.</p></div>
+                        <div class="sk-row-links"><a href="./Veille.html">Veille</a><a href="./projet-portfolio.html">Portfolio</a></div>
+                    </li>
+                </ol>
+            </section>
         </div>
     </main>
 

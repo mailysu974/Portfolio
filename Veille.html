@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Veille technologique — Hoarau Maïlys</title>
     <link rel="stylesheet" href="src/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,6 +12,8 @@
       rel="stylesheet"
     />
 
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="src/detail.css">
 </head>
 <body class="light">
     <header>
@@ -117,196 +119,56 @@
     </header>
 
     <main>
-        <section>
-            <div class="max-w-5xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
+        <div class="pd">
+            <a class="pd-back" href="./index.html"><i class="bx bx-left-arrow-alt"></i>Retour à l'accueil</a>
 
-                <!-- ===================== En-tête de la veille ===================== -->
-                <div class="mb-10 sm:mb-14">
-                    <span class="inline-block font-sans text-[11px] md:text-xs tracking-[0.2em] uppercase text-[var(--blue)] font-semibold mb-3">
-                        Veille technologique
-                    </span>
-                    <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl text-[var(--text)] mb-4">
-                        Intelligence artificielle &amp; technologies numériques
-                    </h1>
-                    <p class="font-sans text-sm sm:text-base text-[var(--text-muted)] max-w-3xl leading-relaxed">
-                        Un focus sur l'IA appliquée à la musique&nbsp;: composition automatique, production,
-                        recommandation et droits d'auteur.
-                    </p>
-
-                    <!-- Problématique -->
-                    <div class="mt-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/70 backdrop-blur-sm shadow-[var(--shadow)] p-5 sm:p-6">
-                        <p class="font-sans text-[11px] md:text-xs tracking-[0.15em] uppercase text-[var(--blue)] font-semibold mb-2">
-                            Problématique
-                        </p>
-                        <p class="font-sans text-sm sm:text-base text-[var(--text)] leading-relaxed italic">
-                            « Les outils et modèles d'IA émergents sont-ils susceptibles de remplacer ou
-                            transformer durablement les métiers musicaux&nbsp;? »
-                        </p>
-                    </div>
-                </div>
-
-                <!-- ===================== Bloc 1 : La création musicale par l'IA ===================== -->
-                <div class="mb-10 sm:mb-14">
-                    <h2 class="font-serif text-2xl sm:text-3xl text-[var(--text)] mb-5 flex items-center gap-3">
-                        <span class="w-8 h-8 rounded-full bg-[var(--green-pale)] text-[var(--blue)] flex items-center justify-center text-sm font-sans font-bold">01</span>
-                        La création de la musique par l'IA
-                    </h2>
-
-                    <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6 hover:shadow-[var(--shadow-lg)] transition-shadow">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                Des logiciels capables de créer des chansons entières
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Suno, Udio, Mureka ou MusicGen (Meta) génèrent une chanson complète — paroles,
-                                mélodie, voix — à partir d'un simple texte. Le Blog du Modérateur recense
-                                14 générateurs de musique par IA.
-                            </p>
-                            <div class="flex flex-wrap gap-2 mt-4">
-                                <span class="tag text-xs">Suno</span>
-                                <span class="tag text-xs">Udio</span>
-                                <span class="tag text-xs">MusicGen</span>
-                            </div>
-                        </div>
-
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6 hover:shadow-[var(--shadow-lg)] transition-shadow">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                L'IA comme assistant du musicien
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Des outils comme Flow Machines (Sony) aident les compositeurs à explorer de
-                                nouvelles combinaisons mélodiques et harmoniques. L'IA appliquée au son permet
-                                aussi d'analyser et de transformer des signaux audio.
-                            </p>
-                            <div class="flex flex-wrap gap-2 mt-4">
-                                <span class="tag text-xs">Flow Machines</span>
-                                <span class="tag text-xs">Traitement du signal</span>
-                            </div>
-                        </div>
-
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6 hover:shadow-[var(--shadow-lg)] transition-shadow sm:col-span-2">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                Conséquences pour les compositeurs
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Le débat oppose « réinvention créative » et « perte d'authenticité » :
-                                plusieurs articles interrogent la place de l'humain dans une musique de plus
-                                en plus générée par IA.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ===================== Bloc 2 : L'installation de l'IA dans l'industrie ===================== -->
-                <div class="mb-10 sm:mb-14">
-                    <h2 class="font-serif text-2xl sm:text-3xl text-[var(--text)] mb-5 flex items-center gap-3">
-                        <span class="w-8 h-8 rounded-full bg-[var(--green-pale)] text-[var(--blue)] flex items-center justify-center text-sm font-sans font-bold">02</span>
-                        L'installation de l'IA dans l'industrie musicale
-                    </h2>
-
-                    <div class="space-y-4 sm:space-y-5">
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                Le mixage et le mastering automatique
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                L'IA intervient désormais à toutes les étapes de la chaîne musicale, de la
-                                composition à la production, en passant par le mixage et les performances live.
-                            </p>
-                        </div>
-
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                Les algorithmes qui choisissent ce qu'on écoute
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Les plateformes de streaming s'appuient sur des algorithmes de recommandation
-                                qui influencent directement ce que le public écoute et la visibilité des artistes.
-                            </p>
-                        </div>
-
-                        <div class="rounded-2xl border border-[var(--accent2)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                La copie de voix et les problèmes de droits
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Deezer a lancé un détecteur de musique générée par IA face à la multiplication
-                                des morceaux truqués (97&nbsp;% des auditeurs se disent trompés). Des morceaux
-                                d'artistes de jazz décédés ont aussi été « ressuscités » par IA et exploités en
-                                streaming, posant la question des droits post-mortem.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ===================== Bloc 3 : métiers détruits ou créés ===================== -->
-                <div class="mb-10 sm:mb-14">
-                    <h2 class="font-serif text-2xl sm:text-3xl text-[var(--text)] mb-5 flex items-center gap-3">
-                        <span class="w-8 h-8 rounded-full bg-[var(--green-pale)] text-[var(--blue)] flex items-center justify-center text-sm font-sans font-bold">03</span>
-                        L'IA détruit-elle les métiers ou en crée-t-elle de nouveaux&nbsp;?
-                    </h2>
-
-                    <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                De nouveaux métiers apparaissent
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Radio France consacre une série de podcasts à « Musique et IA » et l'Université
-                                Rennes 2 organise un séminaire sur IA, création et recherche — signe de
-                                l'émergence de nouveaux métiers et formations.
-                            </p>
-                        </div>
-
-                        <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6">
-                            <h3 class="font-serif text-lg sm:text-xl text-[var(--text)] mb-2">
-                                Les artistes se défendent, des lois se mettent en place
-                            </h3>
-                            <p class="font-sans text-sm text-[var(--text-muted)] leading-relaxed">
-                                Le lancement d'outils de détection (Deezer) et des tribunes critiques
-                                montrent une prise de conscience et les prémices d'un encadrement du secteur.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ===================== Bloc 4 : petits artistes vs grands ===================== -->
-                <div class="mb-10 sm:mb-14">
-                    <h2 class="font-serif text-2xl sm:text-3xl text-[var(--text)] mb-5 flex items-center gap-3">
-                        <span class="w-8 h-8 rounded-full bg-[var(--green-pale)] text-[var(--blue)] flex items-center justify-center text-sm font-sans font-bold">04</span>
-                        Une chance pour les petits artistes&nbsp;?
-                    </h2>
-
-                    <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-[var(--shadow)] p-5 sm:p-6">
-                        <p class="font-sans text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-                            Des plateformes comme Musicful ou AI Make Song permettent de créer une chanson
-                            « sans aucune connaissance musicale », ce qui démocratise la création — mais
-                            profite aussi aux grandes plateformes qui possèdent ces outils.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- ===================== Sources ===================== -->
+            <section class="pd-hero">
                 <div>
-                    <h2 class="font-serif text-2xl sm:text-3xl text-[var(--text)] mb-5">
-                        Sources consultées
-                    </h2>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="tag text-xs sm:text-sm">blogdumoderateur.com</span>
-                        <span class="tag text-xs sm:text-sm">bigmedia.bpifrance.fr</span>
-                        <span class="tag text-xs sm:text-sm">polytechnique-insights.com</span>
-                        <span class="tag text-xs sm:text-sm">radiofrance.fr</span>
-                        <span class="tag text-xs sm:text-sm">liberation.fr</span>
-                        <span class="tag text-xs sm:text-sm">bfmtv.com</span>
-                        <span class="tag text-xs sm:text-sm">univ-rennes2.fr</span>
-                        <span class="tag text-xs sm:text-sm">latribune.fr</span>
-                        <span class="tag text-xs sm:text-sm">fr.musicful.ai</span>
-                        <span class="tag text-xs sm:text-sm">aimakesong.com</span>
-                    </div>
+                    <span class="pd-badge "><i class='bx bx-search-alt'></i> Veille technologique</span>
+                    <ul class="pd-tags"><li>Intelligence artificielle</li><li>Musique</li><li>Streaming</li><li>Droits d'auteur</li></ul>
+                    <h1 class="font-serif">L'IA dans <em>la musique</em></h1>
+                    <p class="pd-subtitle font-sans">Intelligence artificielle et technologies numériques : un focus sur l'IA appliquée à la musique — composition automatique, production, recommandation et droits d'auteur.</p>
+                    <div class="pd-stats"><div class="pd-stat"><strong>4</strong><span>axes étudiés</span></div><div class="pd-stat"><strong>10</strong><span>sources</span></div><div class="pd-stat"><strong>14</strong><span>générateurs d'IA recensés</span></div><div class="pd-stat"><strong>97 %</strong><span>auditeurs trompés</span></div></div>
+                    
                 </div>
+                <div class="pd-hero-media"><div class="pd-hero-cover" style="background:radial-gradient(circle at 80% 20%, rgba(255,211,182,.25), transparent 45%), linear-gradient(145deg,#0d2a6e 0%,#1a4fa8 50%,#1e9e6a 100%)"><i class="bx bx-music"></i><strong>IA &amp; musique</strong><small>Composition · Production · Droits d'auteur</small></div></div>
+            </section>
 
+            <div class="pd-layout">
+                <aside class="pd-toc" aria-label="Sommaire"><p>Sommaire</p><a href="#problematique">Problématique</a><a href="#creation">La création de la musique par l'IA</a><a href="#industrie">L'IA dans l'industrie musicale</a><a href="#metiers">Des métiers détruits ou créés ?</a><a href="#artistes">Une chance pour les petits artistes ?</a><a href="#synthese">Synthèse</a><a href="#sources">Sources consultées</a></aside>
+                <div class="pd-sections">
+                <section class="pd-section" id="problematique">
+                    <h2><span class="pd-num">01</span>Problématique</h2>
+                    <div class="pd-quote"><small>Ma question de départ</small>Les outils et modèles d'IA émergents sont-ils susceptibles de remplacer ou transformer durablement les métiers musicaux ?</div>
+                </section>
+                <section class="pd-section" id="creation">
+                    <h2><span class="pd-num">02</span>La création de la musique par l'IA</h2>
+                    <div class="pd-cards"><div class="pd-card "><i class="bx bx-music"></i><div><h3>Des logiciels qui créent des chansons entières</h3><p>Suno, Udio, Mureka ou MusicGen (Meta) génèrent une chanson complète — paroles, mélodie, voix — à partir d'un simple texte. Le Blog du Modérateur recense 14 générateurs de musique par IA.</p></div></div><div class="pd-card green"><i class="bx bx-bot"></i><div><h3>L'IA comme assistant du musicien</h3><p>Flow Machines (Sony) aide les compositeurs à explorer de nouvelles combinaisons mélodiques et harmoniques. L'IA permet aussi d'analyser et transformer des signaux audio.</p></div></div><div class="pd-card orange"><i class="bx bx-user-voice"></i><div><h3>Conséquences pour les compositeurs</h3><p>Le débat oppose « réinvention créative » et « perte d'authenticité » : quelle place pour l'humain dans une musique de plus en plus générée ?</p></div></div></div>
+                </section>
+                <section class="pd-section" id="industrie">
+                    <h2><span class="pd-num">03</span>L'IA dans l'industrie musicale</h2>
+                    <div class="pd-cards"><div class="pd-card "><i class="bx bx-slider-alt"></i><div><h3>Mixage et mastering automatiques</h3><p>L'IA intervient à toutes les étapes : composition, production, mixage et même performances live.</p></div></div><div class="pd-card "><i class="bx bx-headphone"></i><div><h3>Les algorithmes choisissent ce qu'on écoute</h3><p>Les plateformes de streaming utilisent des algorithmes de recommandation qui influencent ce que le public écoute et la visibilité des artistes.</p></div></div></div><div class="pd-keyfig"><strong>97 %</strong><p><b>La copie de voix et les droits.</b> Deezer a lancé un détecteur de musique générée par IA face à la multiplication des morceaux truqués : 97 % des auditeurs se disent trompés. Des morceaux d'artistes de jazz décédés ont aussi été « ressuscités » par IA, posant la question des droits post-mortem.</p></div>
+                </section>
+                <section class="pd-section" id="metiers">
+                    <h2><span class="pd-num">04</span>Des métiers détruits ou créés ?</h2>
+                    <div class="pd-cards"><div class="pd-card green"><i class="bx bx-briefcase-alt"></i><div><h3>De nouveaux métiers apparaissent</h3><p>Radio France consacre une série de podcasts à « Musique et IA » et l'Université Rennes 2 organise un séminaire IA, création et recherche : de nouveaux métiers et formations émergent.</p></div></div><div class="pd-card orange"><i class="bx bx-shield"></i><div><h3>Les artistes se défendent</h3><p>Outils de détection (Deezer) et tribunes critiques : une prise de conscience et les débuts d'un encadrement du secteur.</p></div></div></div>
+                </section>
+                <section class="pd-section" id="artistes">
+                    <h2><span class="pd-num">05</span>Une chance pour les petits artistes ?</h2>
+                    <p>Des plateformes comme <strong>Musicful</strong> ou <strong>AI Make Song</strong> permettent de créer une chanson « sans aucune connaissance musicale ». Cela démocratise la création… mais profite aussi aux grandes plateformes qui possèdent ces outils.</p>
+                </section>
+                <section class="pd-section" id="synthese">
+                    <h2><span class="pd-num">06</span>Synthèse</h2>
+                    <ul class="pd-list"><li>L'IA sait déjà produire une chanson complète et assiste les musiciens à chaque étape.</li><li>Elle transforme les métiers plus qu'elle ne les remplace : certains rôles évoluent, de nouveaux apparaissent.</li><li>Les enjeux principaux sont l'authenticité, la recommandation algorithmique et les droits d'auteur.</li><li>Le secteur commence à se protéger (détection, encadrement juridique).</li></ul>
+                </section>
+                <section class="pd-section" id="sources">
+                    <h2><span class="pd-num">07</span>Sources consultées</h2>
+                    <div class="pd-sources"><a href="https://blogdumoderateur.com" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>blogdumoderateur.com</a><a href="https://bigmedia.bpifrance.fr" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>bigmedia.bpifrance.fr</a><a href="https://polytechnique-insights.com" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>polytechnique-insights.com</a><a href="https://radiofrance.fr" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>radiofrance.fr</a><a href="https://liberation.fr" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>liberation.fr</a><a href="https://bfmtv.com" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>bfmtv.com</a><a href="https://univ-rennes2.fr" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>univ-rennes2.fr</a><a href="https://latribune.fr" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>latribune.fr</a><a href="https://fr.musicful.ai" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>fr.musicful.ai</a><a href="https://aimakesong.com" target="_blank" rel="noopener"><i class="bx bx-link-external"></i>aimakesong.com</a></div>
+                </section>
+                </div>
             </div>
-        </section>
+            
+        </div>
     </main>
 
     <button class="scroll-to-top" aria-label="scroll to top">
@@ -344,6 +206,7 @@
             </div>
         </div>
     </footer>
+    <script src="src/detail.js"></script>
     <script src="src/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>

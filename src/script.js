@@ -66,13 +66,16 @@ function toggleDarkMode() {
 }
 
 /*------------------------Pop bubble-------------------------------*/
-const bubble = document.querySelectorAll(".bubble");
-bubble.forEach(b => {
+// Clic sur une bulle : elle éclate, puis réapparaît quelques secondes plus tard.
+document.querySelectorAll(".bubble").forEach(b => {
   b.addEventListener("click", () => {
-    b.classList.add("clicked");
-    setTimeout(function () {
-      b.classList.remove("bubble");
-    }, 100);
+    if (b.classList.contains("pop") || b.classList.contains("gone")) return;
+    b.classList.add("pop");
+    setTimeout(() => {
+      b.classList.replace("pop", "gone");
+      const delai = 3000 + Math.random() * 2000; // entre 3 et 5 secondes
+      setTimeout(() => b.classList.remove("gone"), delai);
+    }, 300);
   });
 });
 
@@ -253,24 +256,35 @@ if (form) {
                 submitButton.textContent = 'Envoi en cours…';
             }
 
-            const formData = new FormData(form);
+            // Envoi vers Web3Forms (https://web3forms.com) : le message arrive par email.
+            const donnees = Object.fromEntries(new FormData(form));
+            donnees.subject = 'Portfolio — nouveau message de ' + prenom.value.trim() + ' ' + nom.value.trim();
+            donnees.name = prenom.value.trim() + ' ' + nom.value.trim();
+            donnees.botcheck = form.querySelector('[name="botcheck"]')?.checked || false;
 
-            fetch('/', {
+            // Abandon si le serveur ne répond pas au bout de 15 secondes
+            const controleur = new AbortController();
+            const minuteur = setTimeout(() => controleur.abort(), 15000);
+
+            fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                body: new URLSearchParams(formData).toString(),
+                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                body: JSON.stringify(donnees),
+                signal: controleur.signal,
             })
-                .then((response) => {
-                    if (!response.ok) {
-                        throw new Error('Réponse réseau invalide (' + response.status + ')');
+                .then((response) => response.json().catch(() => ({})).then((data) => ({ response, data })))
+                .then(({ response, data }) => {
+                    if (!response.ok || data.success !== true) {
+                        throw new Error(data.message || ('Réponse invalide (' + response.status + ')'));
                     }
                     showSuccessMessage();
                 })
                 .catch((error) => {
-                    console.error('Erreur lors de l\'envoi du formulaire :', error);
-                    alert('Une erreur est survenue lors de l\'envoi de votre message. Veuillez réessayer, ou me contacter directement via LinkedIn.');
+                    console.error("Erreur lors de l'envoi du formulaire :", error);
+                    alert("Le message n'a pas pu être envoyé. Vérifiez votre connexion puis réessayez, ou contactez-moi via LinkedIn.");
                 })
                 .finally(() => {
+                    clearTimeout(minuteur);
                     if (submitButton) {
                         submitButton.disabled = false;
                         submitButton.textContent = 'Envoyer';
@@ -290,14 +304,22 @@ if (form) {
 
 /*------------------------Filtre des réalisations (Tous / Pro / Perso)-------------------------------*/
 const tabBtns = document.querySelectorAll('.tab-btn');
-const projectCards = document.querySelectorAll('.project-card');
+const filterables = document.querySelectorAll('.realisation-body [data-type]');
+const projectsHeader = document.querySelector('.projects-header');
+const projectsGrid = document.querySelector('.projects-grid');
+
 tabBtns.forEach(btn => {
     btn.addEventListener('click', () => {
         tabBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
-        projectCards.forEach(card => {
-            card.classList.toggle('hidden', filter !== 'all' && card.dataset.type !== filter);
+        filterables.forEach(el => {
+            el.classList.toggle('is-hidden', filter !== 'all' && el.dataset.type !== filter);
         });
+        // Masquer le titre "Projets" s'il n'y a plus aucune carte visible dans la grille
+        if (projectsHeader && projectsGrid) {
+            const anyVisible = projectsGrid.querySelector('.project-card:not(.is-hidden)');
+            projectsHeader.classList.toggle('is-hidden', !anyVisible);
+        }
     });
 });

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Stage Mael Corp — Hoarau Maïlys</title>
     <link rel="stylesheet" href="src/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,6 +12,8 @@
       rel="stylesheet"
     />
     
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="src/detail.css">
 </head>
 <body class="light">
     <header>
@@ -116,130 +118,55 @@
         </div>
     </header>
     <main>
-        <section>
-            <div class="projet-stage-page">
-                <h1 class="font-serif">Mon stage chez Mael Corp</h1>
-                <p class="stage-subtitle font-sans">Développement d'une interface de facturation — Nice</p>
+        <div class="pd">
+            <a class="pd-back" href="./realisation.html"><i class="bx bx-left-arrow-alt"></i>Retour aux réalisations</a>
 
-                <!-- Bandeau d'infos clés -->
-                <div class="stage-meta">
-                    <div class="stage-meta-item">
-                        <span class="font-sans">Entreprise</span>
-                        <strong class="font-sans">Mael Corp</strong>
-                    </div>
-                    <div class="stage-meta-item">
-                        <span class="font-sans">Lieu</span>
-                        <strong class="font-sans">Nice</strong>
-                    </div>
-                    <div class="stage-meta-item">
-                        <span class="font-sans">Durée</span>
-                        <strong class="font-sans">03 → 28 août, puis 14 → 30 sept. (lun/mar)</strong>
-                    </div>
-                    <div class="stage-meta-item">
-                        <span class="font-sans">Service</span>
-                        <strong class="font-sans">Développement</strong>
-                    </div>
+            <section class="pd-hero">
+                <div>
+                    <span class="pd-badge "><i class='bx bx-briefcase-alt-2'></i> Stage professionnel · Mael Corp</span>
+                    <ul class="pd-tags"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>SQL</li><li>Docker</li><li>pnpm</li><li>GitLab CI/CD</li><li>ESLint / Prettier</li><li>Vitest</li></ul>
+                    <h1 class="font-serif">Mon stage chez <em>Mael Corp</em></h1>
+                    <p class="pd-subtitle font-sans">Développement d'une interface de facturation au sein de l'équipe développement, à Nice.</p>
+                    <div class="pd-stats"><div class="pd-stat"><strong>2</strong><span>périodes de stage</span></div><div class="pd-stat"><strong>Nice</strong><span>lieu</span></div><div class="pd-stat"><strong>3</strong><span>missions</span></div><div class="pd-stat"><strong>Dév.</strong><span>service</span></div></div>
+                    
                 </div>
+                <div class="pd-hero-media"><div class="pd-window-bar"><span></span><span></span><span></span></div><div class="pd-hero-cover"><i class="bx bx-receipt"></i><strong>Interface de facturation</strong><small>Mael Corp · Nice</small></div></div>
+            </section>
 
-                <!-- Contexte de la mission -->
-                <div class="stage-block">
-                    <h2 class="font-serif">Contexte de la mission</h2>
-                    <p class="font-sans">
-                        Lors de mon stage chez Mael Corp, à Nice, j'ai rejoint l'équipe de développement pour
-                        travailler sur une interface de facturation. Le projet était déjà bien avancé : l'entreprise
-                        utilise <strong>Next.js</strong> et <strong>TypeScript</strong> pour le site, une base de
-                        données avec des scripts <strong>SQL</strong>, et un système appelé <strong>worker</strong>
-                        qui gère des tâches automatiques en arrière-plan. Tout est organisé avec <strong>Docker</strong>
-                        (pour faire tourner le projet facilement) et une pipeline <strong>GitLab</strong> qui vérifie
-                        le code automatiquement à chaque envoi. Mon rôle a été de créer la partie visible de l'outil
-                        de facturation, en m'appuyant sur ce qui existait déjà, tout en échangeant directement avec
-                        des clients.
-                    </p>
-                </div>
-
-                <!-- Mes missions -->
-                <div class="stage-block">
-                    <h2 class="font-serif">Mes missions</h2>
-                    <div class="mission-grid">
-                        <div class="mission-card">
-                            <h3 class="font-serif">Interface de facturation</h3>
-                            <p class="font-sans">
-                                J'ai créé les pages permettant de voir, créer et suivre les factures, avec Next.js et
-                                TypeScript, en me connectant aux données déjà présentes dans le projet.
-                            </p>
-                        </div>
-                        <div class="mission-card">
-                            <h3 class="font-serif">Réunions clients</h3>
-                            <p class="font-sans">
-                                J'ai assisté à des réunions avec des clients de l'entreprise, pour comprendre ce
-                                qu'ils attendaient de l'outil de facturation.
-                            </p>
-                        </div>
-                        <div class="mission-card">
-                            <h3 class="font-serif">Préparation du futur mailing</h3>
-                            <p class="font-sans">
-                                J'ai créé des tables dans Supabase (un outil de base de données) qui serviront plus
-                                tard à envoyer automatiquement des emails aux clients.
-                            </p>
-                        </div>
+            <div class="pd-layout">
+                <aside class="pd-toc" aria-label="Sommaire"><p>Sommaire</p><a href="#contexte">Contexte de la mission</a><a href="#missions">Mes missions</a><a href="#chronologie">Chronologie</a><a href="#technologies">Technologies utilisées</a><a href="#bilan">Ce que j'en retiens</a><a href="#competences">Compétences mobilisées</a></aside>
+                <div class="pd-sections">
+                <section class="pd-section" id="contexte">
+                    <h2><span class="pd-num">01</span>Contexte de la mission</h2>
+                    <p>J'ai rejoint l'équipe de développement de Mael Corp pour travailler sur une <strong>interface de facturation</strong>. Le projet était déjà bien avancé : mon rôle a été de créer la partie visible de l'outil en m'appuyant sur ce qui existait, tout en échangeant directement avec des clients.</p><div class="pd-cards"><div class="pd-card "><i class="bx bx-code-block"></i><div><h3>Application</h3><p>Site en Next.js et TypeScript.</p></div></div><div class="pd-card "><i class="bx bx-data"></i><div><h3>Données</h3><p>Base de données avec scripts SQL et un worker pour les tâches automatiques en arrière-plan.</p></div></div><div class="pd-card green"><i class="bx bx-git-merge"></i><div><h3>Outillage</h3><p>Docker pour lancer le projet facilement et pipeline GitLab qui vérifie le code à chaque envoi.</p></div></div></div>
+                </section>
+                <section class="pd-section" id="missions">
+                    <h2><span class="pd-num">02</span>Mes missions</h2>
+                    <div class="pd-cards"><div class="pd-card "><i class="bx bx-receipt"></i><div><h3>Interface de facturation</h3><p>Pages pour voir, créer et suivre les factures, connectées aux données déjà présentes dans le projet.</p></div></div><div class="pd-card orange"><i class="bx bx-conversation"></i><div><h3>Réunions clients</h3><p>Participation à des réunions avec des clients pour comprendre ce qu'ils attendaient de l'outil.</p></div></div><div class="pd-card green"><i class="bx bx-mail-send"></i><div><h3>Préparation du mailing</h3><p>Création de tables Supabase qui serviront à envoyer automatiquement des emails aux clients.</p></div></div></div>
+                </section>
+                <section class="pd-section" id="chronologie">
+                    <h2><span class="pd-num">03</span>Chronologie</h2>
+                    <div class="pd-timeline">
+                        <div class="pd-tl-item"><span class="pd-tl-date">03 → 28 août</span><h3>Période 1 — Interface de facturation</h3><p>Découverte de l'entreprise et du projet, puis création de l'interface de facturation. Premières réunions clients.</p></div>
+                        <div class="pd-tl-item"><span class="pd-tl-date">14 → 30 sept. · lundi et mardi</span><h3>Période 2 — Système de mailing</h3><p>Reprise à temps partiel : création des tables Supabase pour le futur système d'emails automatiques.</p></div>
                     </div>
-                </div>
-
-                <!-- Chronologie -->
-                <div class="stage-block">
-                    <h2 class="font-serif">Chronologie</h2>
-                    <div class="stage-timeline">
-                        <div class="timeline-item">
-                            <span class="timeline-date">03 → 28 août</span>
-                            <div class="timeline-content">
-                                <h3 class="font-serif">Période 1 — Interface de facturation</h3>
-                                <p class="font-sans">
-                                    J'ai découvert le projet et l'entreprise, puis j'ai commencé à créer l'interface
-                                    de facturation. J'ai aussi participé à mes premières réunions clients.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <span class="timeline-date">14 → 30 sept. (lun. et mar.)</span>
-                            <div class="timeline-content">
-                                <h3 class="font-serif">Période 2 — Système de mailing</h3>
-                                <p class="font-sans">
-                                    Reprise du stage à temps partiel : j'ai créé les tables Supabase qui serviront
-                                    plus tard pour le système d'emails automatiques.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Technologies -->
-                <div class="stage-block">
-                    <h2 class="font-serif">Technologies utilisées</h2>
-                    <div class="card-tags">
-                        <span class="tag text-xs sm:text-sm">Next.js</span>
-                        <span class="tag text-xs sm:text-sm">TypeScript</span>
-                        <span class="tag text-xs sm:text-sm">Supabase</span>
-                        <span class="tag text-xs sm:text-sm">SQL</span>
-                        <span class="tag text-xs sm:text-sm">Docker</span>
-                        <span class="tag text-xs sm:text-sm">pnpm</span>
-                        <span class="tag text-xs sm:text-sm">GitLab CI/CD</span>
-                        <span class="tag text-xs sm:text-sm">ESLint / Prettier</span>
-                        <span class="tag text-xs sm:text-sm">Vitest</span>
-                    </div>
-                </div>
-
-                <!-- Bilan -->
-                <div class="stage-block">
-                    <h2 class="font-serif">Ce que j'en retiens</h2>
-                    <p class="font-sans">
-                        Ce stage m'a permis de travailler sur un vrai projet, avec de vraies contraintes. J'ai appris
-                        à m'intégrer dans un projet déjà commencé, plutôt que de partir de zéro, et à échanger
-                        directement avec des clients pour bien comprendre leurs besoins. J'ai aussi découvert
-                        Supabase en préparant les bases du futur système de mailing.
-                    </p>
+                </section>
+                <section class="pd-section" id="technologies">
+                    <h2><span class="pd-num">04</span>Technologies utilisées</h2>
+                    <div class="pd-table-wrap"><table class="pd-table"><thead><tr><th>Technologie</th><th>Utilisation</th></tr></thead><tbody><tr><td>Next.js / TypeScript</td><td>Pages de l'interface de facturation</td></tr><tr><td>SQL / Supabase</td><td>Base de données et tables du futur mailing</td></tr><tr><td>Docker</td><td>Lancer le projet en local</td></tr><tr><td>pnpm</td><td>Gestion des dépendances</td></tr><tr><td>GitLab CI/CD</td><td>Vérification automatique du code à chaque envoi</td></tr><tr><td>ESLint / Prettier · Vitest</td><td>Qualité du code et tests</td></tr></tbody></table></div>
+                </section>
+                <section class="pd-section" id="bilan">
+                    <h2><span class="pd-num">05</span>Ce que j'en retiens</h2>
+                    <p>Ce stage m'a permis de travailler sur un vrai projet, avec de vraies contraintes. J'ai appris à <strong>m'intégrer dans un projet déjà commencé</strong> plutôt que de partir de zéro, et à <strong>échanger directement avec des clients</strong> pour bien comprendre leurs besoins. J'ai aussi découvert Supabase en préparant les bases du futur système de mailing.</p>
+                </section>
+                <section class="pd-section" id="competences">
+                    <h2><span class="pd-num">06</span>Compétences mobilisées</h2>
+                    <div class="pd-skills"><div class="pd-skill"><i class="bx bx-check-circle"></i><div><strong>Concevoir et développer une solution applicative</strong><span>Interface de facturation en Next.js / TypeScript.</span></div></div><div class="pd-skill"><i class="bx bx-check-circle"></i><div><strong>Gérer les données</strong><span>Création de tables Supabase.</span></div></div><div class="pd-skill"><i class="bx bx-check-circle"></i><div><strong>Travailler en mode projet</strong><span>Intégration dans une équipe, GitLab et CI/CD.</span></div></div><div class="pd-skill"><i class="bx bx-check-circle"></i><div><strong>Répondre aux besoins des utilisateurs</strong><span>Réunions avec les clients.</span></div></div></div>
+                </section>
                 </div>
             </div>
-        </section>
+            
+        </div>
     </main>
     <button class="scroll-to-top" aria-label="scroll to top">
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
@@ -277,6 +204,7 @@
             </div>
         </div>
     </footer>
+    <script src="src/detail.js"></script>
     <script src="src/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>

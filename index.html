@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet"/>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="src/detail.css">
 </head>
 
   <!-- Classe "light" appliquée par défaut ; le JS bascule en "dark" via le bouton darkmode -->
@@ -112,11 +114,9 @@
          CONTENU PRINCIPAL — propre à la page Accueil
     ================================================ -->
     <main>
-
-        <!-- Bannière animée avec bulles décoratives -->
+        <!-- Bannière animée avec bulles décoratives (cliquer pour les éclater) -->
         <div class="banner">
             <div class="container-bubble">
-                <!-- Chaque .bubble contient 5 <span> représentant des particules animées -->
                 <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
                 <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
                 <div class="bubble"><span></span><span></span><span></span><span></span><span></span></div>
@@ -125,30 +125,51 @@
             </div>
         </div>
 
-        <!-- Section de présentation personnelle -->
-        <section class="information">
-            <!-- Photo de profil principale -->
-            <img class="photo" src="Resource/Photo_Maïlys.jpeg" alt="photo">
-            <!-- Texte de présentation "Qui suis-je ?" -->
-            <div class="apropos">
-                <h3 class="font-serif text-2xl sm:text-3xl md:text-4xl">Qui suis-je ?</h3>
-                <p class="font-sans text-sm sm:text-base md:text-lg leading-relaxed">Eleve en informatique je suis passionnée par le développement et je souhaite contribuer à des projets innovants.<br>
-                    Je suis motivée, curieuse et toujours prête à apprendre de nouvelles technologies pour améliorer mes compétences et créer des solutions efficaces.<br>
-                </p>
-            </div>
-        </section>
-        <section class="information">
-            <!-- Logo Iris -->
-            <img class="ecole" src="Resource/IRIS.png" alt="photo">
-            <!-- Texte de présentation "Mes étude ?" -->
-            <div class="apropos">
-                <h3 class="font-serif text-2xl sm:text-3xl md:text-4xl">Mes études</h3>
-                <p class="font-sans text-sm sm:text-base md:text-lg leading-relaxed">Je prépare un BTS SIO option SLAM (Solutions Logicielles et Applications Métiers), en 2ème année, à l'école IRIS de Nice.</p>
+        <div class="home-wrap">
 
-                <p class="font-sans text-sm sm:text-base md:text-lg leading-relaxed">Cette formation m'apprend à développer des applications, concevoir des bases de données et sécuriser des services informatiques, à travers des projets concrets et des mises en situation professionnelle.</p>
-
+            <!-- Présentation -->
+            <div class="home-card home-intro">
+                <div class="home-photo">
+                    <img src="Resource/Photo_Maïlys.jpeg" alt="Photo de Maïlys Hoarau">
+                </div>
+                <div class="home-intro-text">
+                    <span class="pd-badge"><i class='bx bx-code-alt'></i> BTS SIO SLAM · IRIS Nice</span>
+                    <h2 class="font-serif">Qui suis-je ?</h2>
+                    <p class="font-sans">Élève en informatique, je suis passionnée par le développement et je souhaite contribuer à des projets innovants.</p>
+                    <p class="font-sans">Je suis motivée, curieuse et toujours prête à apprendre de nouvelles technologies pour améliorer mes compétences et créer des solutions efficaces.</p>
+                    <div class="home-actions">
+                        <a class="pd-btn primary" href="./realisation.html"><i class="bx bx-briefcase"></i>Mes réalisations</a>
+                        <a class="pd-btn" href="./cv.html"><i class="bx bx-file"></i>Mon CV</a>
+                        <a class="pd-btn" href="./contact.html"><i class="bx bx-envelope"></i>Me contacter</a>
+                    </div>
+                </div>
             </div>
-        </section>
+
+            <!-- Études -->
+            <div class="home-card home-studies">
+                <div class="home-studies-text">
+                    <span class="pd-badge green"><i class='bx bxs-graduation'></i> Formation</span>
+                    <h2 class="font-serif">Mes études</h2>
+                    <dl class="home-facts">
+                        <div><dt>Diplôme</dt><dd>BTS SIO</dd></div>
+                        <div><dt>Option</dt><dd>SLAM</dd></div>
+                        <div><dt>Année</dt><dd>2<sup>e</sup> année</dd></div>
+                        <div><dt>École</dt><dd>IRIS Nice</dd></div>
+                    </dl>
+                    <p class="font-sans">Je prépare un BTS SIO option SLAM (Solutions Logicielles et Applications Métiers), en 2<sup>e</sup> année, à l'école IRIS de Nice.</p>
+                    <p class="font-sans">Cette formation m'apprend à développer des applications, concevoir des bases de données et sécuriser des services informatiques, à travers des projets concrets et des mises en situation professionnelle.</p>
+                </div>
+                <div class="home-logo"><img src="Resource/IRIS.png" alt="Logo de l'école IRIS"></div>
+            </div>
+
+            <!-- Accès rapide -->
+            <div class="home-links">
+                <a class="home-link" href="./competence.html"><i class="bx bx-bulb"></i><strong>Compétences</strong><span>Technologies et compétences BTS</span><i class="bx bx-right-arrow-alt home-arrow"></i></a>
+                <a class="home-link" href="./realisation.html"><i class="bx bx-code-block"></i><strong>Réalisations</strong><span>NVB CRM, Backstage, sites web</span><i class="bx bx-right-arrow-alt home-arrow"></i></a>
+                <a class="home-link" href="./projet-stage.html"><i class="bx bx-briefcase-alt-2"></i><strong>Stage</strong><span>Interface de facturation — Mael Corp</span><i class="bx bx-right-arrow-alt home-arrow"></i></a>
+                <a class="home-link" href="./Veille.html"><i class="bx bx-search-alt"></i><strong>Veille</strong><span>L'IA dans la musique</span><i class="bx bx-right-arrow-alt home-arrow"></i></a>
+            </div>
+        </div>
     </main>
 
     <!-- Bouton flottant pour remonter en haut de la page -->

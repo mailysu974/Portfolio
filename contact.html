@@ -153,10 +153,13 @@
 				<div class="form">
 					<h2 class="font-serif text-2xl sm:text-3xl md:text-4xl">Contact</h2>
 					<p class="font-sans text-sm sm:text-base">Pour me contacter, veuillez remplir le formulaire ci-dessous :</p>
-					<form id="inscriptionForm" name="contact" method="post" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-						<input type="hidden" name="form-name" value="contact" />
+					<form id="inscriptionForm" name="contact" action="https://api.web3forms.com/submit" method="POST" novalidate>
+						<!-- Réglages Web3Forms : le message est envoyé par email (clé publique) -->
+						<input type="hidden" name="access_key" value="2461e917-e352-4694-8fa8-b2871f64fe64" />
+						<input type="hidden" name="subject" value="Portfolio — nouveau message" />
+						<input type="hidden" name="from_name" value="Portfolio Maïlys" />
 						<p class="hidden" aria-hidden="true">
-							<label>Ne pas remplir si vous êtes humain : <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+							<label>Ne pas remplir si vous êtes humain : <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" /></label>
 						</p>
 						<div>
 							<label for="prenom" class="text-sm md:text-base"
